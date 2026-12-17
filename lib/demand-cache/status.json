@@ -1,0 +1,11 @@
+{
+  "mnre": {
+    "id": "mnre",
+    "name": "MNRE Physical Progress",
+    "sourceUrl": "https://mnre.gov.in/en/physical-progress/",
+    "lastAttemptAt": "2026-09-27T07:13:21.661Z",
+    "lastSuccessAt": "2026-09-27T07:13:21.661Z",
+    "status": "ok",
+    "schedule": "monthly"
+  }
+}

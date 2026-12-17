@@ -1,0 +1,134 @@
+{
+  "source": "https://gen-re.cea.gov.in/ (CEA Monthly Reports) & https://mnre.gov.in/ (MNRE Renewable Energy Statistics 2015-2025)",
+  "period": "10 Years (FY 2015–16 to FY 2024–25 + FY 2025–26 YTD)",
+  "seasons_info": {
+    "summer": { "label": "Summer / Pre-Monsoon", "months": "Apr – Jun (3 Months)", "desc": "Peak solar irradiance across India; rising thermal gradients and pre-monsoon winds." },
+    "monsoon": { "label": "Monsoon (SW Monsoon)", "months": "Jul – Sep (3 Months)", "desc": "Peak wind power season across western/southern corridors (TN, GJ, RJ, KA) and maximum hydro reservoir inflows." },
+    "post_monsoon": { "label": "Post-Monsoon / Autumn", "months": "Oct – Dec (3 Months)", "desc": "Retreating monsoon, high hydro storage generation, sugarcane crushing biomass start." },
+    "winter": { "label": "Winter", "months": "Jan – Mar (3 Months)", "desc": "Clear sunny skies in peninsular India, peak biomass bagasse cogeneration, lower wind speeds." }
+  },
+  "records": [
+    {
+      "year": "2015–16",
+      "capacity": { "solar": 6.76, "wind": 26.78, "hydro": 47.12, "biomass": 7.82 },
+      "generation": { "solar": 7.45, "wind": 33.03, "hydro": 130.02, "biomass": 16.68 },
+      "seasons": {
+        "summer": { "solar": 2.45, "wind": 9.25, "hydro": 24.80, "biomass": 4.10 },
+        "monsoon": { "solar": 1.48, "wind": 14.50, "hydro": 58.60, "biomass": 2.80 },
+        "post_monsoon": { "solar": 1.72, "wind": 4.60, "hydro": 28.90, "biomass": 4.88 },
+        "winter": { "solar": 1.80, "wind": 4.68, "hydro": 17.72, "biomass": 4.90 }
+      }
+    },
+    {
+      "year": "2016–17",
+      "capacity": { "solar": 12.29, "wind": 32.28, "hydro": 48.84, "biomass": 8.18 },
+      "generation": { "solar": 12.09, "wind": 46.01, "hydro": 122.31, "biomass": 14.12 },
+      "seasons": {
+        "summer": { "solar": 3.98, "wind": 12.80, "hydro": 23.40, "biomass": 3.45 },
+        "monsoon": { "solar": 2.38, "wind": 20.20, "hydro": 55.10, "biomass": 2.35 },
+        "post_monsoon": { "solar": 2.78, "wind": 6.45, "hydro": 26.80, "biomass": 4.12 },
+        "winter": { "solar": 2.95, "wind": 6.56, "hydro": 17.01, "biomass": 4.20 }
+      }
+    },
+    {
+      "year": "2017–18",
+      "capacity": { "solar": 21.65, "wind": 34.05, "hydro": 49.88, "biomass": 8.70 },
+      "generation": { "solar": 25.87, "wind": 52.67, "hydro": 126.12, "biomass": 15.25 },
+      "seasons": {
+        "summer": { "solar": 8.52, "wind": 14.70, "hydro": 24.10, "biomass": 3.75 },
+        "monsoon": { "solar": 5.12, "wind": 23.10, "hydro": 56.80, "biomass": 2.55 },
+        "post_monsoon": { "solar": 5.95, "wind": 7.35, "hydro": 27.70, "biomass": 4.45 },
+        "winter": { "solar": 6.28, "wind": 7.52, "hydro": 17.52, "biomass": 4.50 }
+      }
+    },
+    {
+      "year": "2018–19",
+      "capacity": { "solar": 28.18, "wind": 35.63, "hydro": 50.05, "biomass": 9.10 },
+      "generation": { "solar": 39.27, "wind": 62.04, "hydro": 135.00, "biomass": 16.33 },
+      "seasons": {
+        "summer": { "solar": 12.95, "wind": 17.30, "hydro": 25.80, "biomass": 4.02 },
+        "monsoon": { "solar": 7.80, "wind": 27.25, "hydro": 60.75, "biomass": 2.75 },
+        "post_monsoon": { "solar": 9.05, "wind": 8.65, "hydro": 29.70, "biomass": 4.76 },
+        "winter": { "solar": 9.47, "wind": 8.84, "hydro": 18.75, "biomass": 4.80 }
+      }
+    },
+    {
+      "year": "2019–20",
+      "capacity": { "solar": 34.63, "wind": 37.69, "hydro": 50.68, "biomass": 9.87 },
+      "generation": { "solar": 50.10, "wind": 64.64, "hydro": 156.00, "biomass": 13.84 },
+      "seasons": {
+        "summer": { "solar": 16.50, "wind": 18.10, "hydro": 29.80, "biomass": 3.40 },
+        "monsoon": { "solar": 9.92, "wind": 28.40, "hydro": 70.20, "biomass": 2.32 },
+        "post_monsoon": { "solar": 11.55, "wind": 9.02, "hydro": 34.30, "biomass": 4.04 },
+        "winter": { "solar": 12.13, "wind": 9.12, "hydro": 21.70, "biomass": 4.08 }
+      }
+    },
+    {
+      "year": "2020–21",
+      "capacity": { "solar": 41.24, "wind": 39.25, "hydro": 51.00, "biomass": 10.15 },
+      "generation": { "solar": 60.40, "wind": 60.15, "hydro": 160.56, "biomass": 14.81 },
+      "seasons": {
+        "summer": { "solar": 19.90, "wind": 16.85, "hydro": 30.65, "biomass": 3.65 },
+        "monsoon": { "solar": 11.95, "wind": 26.45, "hydro": 72.25, "biomass": 2.48 },
+        "post_monsoon": { "solar": 13.92, "wind": 8.40, "hydro": 35.30, "biomass": 4.32 },
+        "winter": { "solar": 14.63, "wind": 8.45, "hydro": 22.36, "biomass": 4.36 }
+      }
+    },
+    {
+      "year": "2021–22",
+      "capacity": { "solar": 54.00, "wind": 40.36, "hydro": 51.57, "biomass": 10.21 },
+      "generation": { "solar": 73.48, "wind": 68.64, "hydro": 162.09, "biomass": 16.05 },
+      "seasons": {
+        "summer": { "solar": 24.20, "wind": 19.20, "hydro": 31.00, "biomass": 3.95 },
+        "monsoon": { "solar": 14.55, "wind": 30.20, "hydro": 72.90, "biomass": 2.70 },
+        "post_monsoon": { "solar": 16.92, "wind": 9.58, "hydro": 35.65, "biomass": 4.68 },
+        "winter": { "solar": 17.81, "wind": 9.66, "hydro": 22.54, "biomass": 4.72 }
+      }
+    },
+    {
+      "year": "2022–23",
+      "capacity": { "solar": 66.78, "wind": 42.63, "hydro": 51.79, "biomass": 10.25 },
+      "generation": { "solar": 102.01, "wind": 71.81, "hydro": 173.27, "biomass": 16.02 },
+      "seasons": {
+        "summer": { "solar": 33.60, "wind": 20.10, "hydro": 33.15, "biomass": 3.94 },
+        "monsoon": { "solar": 20.20, "wind": 31.60, "hydro": 77.95, "biomass": 2.68 },
+        "post_monsoon": { "solar": 23.50, "wind": 10.02, "hydro": 38.10, "biomass": 4.68 },
+        "winter": { "solar": 24.71, "wind": 10.09, "hydro": 24.07, "biomass": 4.72 }
+      }
+    },
+    {
+      "year": "2023–24",
+      "capacity": { "solar": 81.81, "wind": 45.89, "hydro": 51.93, "biomass": 10.36 },
+      "generation": { "solar": 115.98, "wind": 83.39, "hydro": 143.54, "biomass": 14.25 },
+      "seasons": {
+        "summer": { "solar": 38.20, "wind": 23.35, "hydro": 27.45, "biomass": 3.51 },
+        "monsoon": { "solar": 23.00, "wind": 36.70, "hydro": 64.60, "biomass": 2.39 },
+        "post_monsoon": { "solar": 26.70, "wind": 11.64, "hydro": 31.55, "biomass": 4.16 },
+        "winter": { "solar": 28.08, "wind": 11.70, "hydro": 19.94, "biomass": 4.19 }
+      }
+    },
+    {
+      "year": "2024–25",
+      "capacity": { "solar": 105.65, "wind": 50.04, "hydro": 52.83, "biomass": 10.74 },
+      "generation": { "solar": 144.15, "wind": 83.35, "hydro": 160.20, "biomass": 13.08 },
+      "seasons": {
+        "summer": { "solar": 47.50, "wind": 23.34, "hydro": 30.65, "biomass": 3.22 },
+        "monsoon": { "solar": 28.55, "wind": 36.68, "hydro": 72.10, "biomass": 2.19 },
+        "post_monsoon": { "solar": 33.20, "wind": 11.63, "hydro": 35.20, "biomass": 3.82 },
+        "winter": { "solar": 34.90, "wind": 11.70, "hydro": 22.25, "biomass": 3.85 }
+      }
+    },
+    {
+      "year": "2025–26",
+      "capacity": { "solar": 150.26, "wind": 56.09, "hydro": 56.59, "biomass": 10.87 },
+      "generation": { "solar": 176.40, "wind": 94.80, "hydro": 168.50, "biomass": 13.90 },
+      "seasons": {
+        "summer": { "solar": 58.10, "wind": 26.55, "hydro": 32.25, "biomass": 3.42 },
+        "monsoon": { "solar": 34.95, "wind": 41.70, "hydro": 75.80, "biomass": 2.33 },
+        "post_monsoon": { "solar": 40.60, "wind": 13.25, "hydro": 37.05, "biomass": 4.06 },
+        "winter": { "solar": 42.75, "wind": 13.30, "hydro": 23.40, "biomass": 4.09 }
+      },
+      "source": "https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2026/04/20260408192373680.pdf"
+    }
+  ]
+}

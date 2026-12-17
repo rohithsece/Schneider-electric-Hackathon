@@ -1,0 +1,138 @@
+{
+  "festivals": [
+    {
+      "id": "diwali",
+      "name": "Diwali",
+      "date_rule": { "kind": "hindu_lunar", "approx_month": 10, "approx_day": 20, "duration_days": 5 },
+      "applicable_states": "all",
+      "default_uplift_pct": 12,
+      "notes": "Lighting + commercial peak; North/West stronger. Lunar Kartika Amavasya — update yearly."
+    },
+    {
+      "id": "holi",
+      "name": "Holi",
+      "date_rule": { "kind": "hindu_lunar", "approx_month": 3, "approx_day": 14, "duration_days": 2 },
+      "applicable_states": "all",
+      "default_uplift_pct": 6,
+      "notes": "Evening gatherings; stronger in Northern & Western states."
+    },
+    {
+      "id": "navratri_durga_puja",
+      "name": "Navratri / Durga Puja",
+      "date_rule": { "kind": "hindu_lunar", "approx_month": 10, "approx_day": 1, "duration_days": 9 },
+      "applicable_states": ["West Bengal", "Odisha", "Assam", "Bihar", "Jharkhand", "Tripura", "Gujarat", "Maharashtra"],
+      "default_uplift_pct": 10,
+      "notes": "Pandals (East) and garba nights (Gujarat/MH) drive evening peaks."
+    },
+    {
+      "id": "ganesh_chaturthi",
+      "name": "Ganesh Chaturthi",
+      "date_rule": { "kind": "hindu_lunar", "approx_month": 8, "approx_day": 27, "duration_days": 11 },
+      "applicable_states": ["Maharashtra", "Goa", "Karnataka", "Telangana", "Andhra Pradesh"],
+      "default_uplift_pct": 9,
+      "notes": "Immersion days see localized spikes in Mumbai/Pune corridors."
+    },
+    {
+      "id": "onam",
+      "name": "Onam",
+      "date_rule": { "kind": "hindu_lunar", "approx_month": 8, "approx_day": 28, "duration_days": 10 },
+      "applicable_states": ["Kerala"],
+      "default_uplift_pct": 8,
+      "notes": "Residential + commercial load; Chingam month."
+    },
+    {
+      "id": "pongal",
+      "name": "Pongal / Makar Sankranti",
+      "date_rule": { "kind": "fixed", "month": 1, "day": 14 },
+      "applicable_states": ["Tamil Nadu", "Andhra Pradesh", "Telangana", "Karnataka", "Puducherry"],
+      "default_uplift_pct": 7,
+      "notes": "Solar calendar — fixed mid-January."
+    },
+    {
+      "id": "eid_fitr",
+      "name": "Eid al-Fitr",
+      "date_rule": { "kind": "islamic", "name": "eid_fitr" },
+      "applicable_states": "all",
+      "default_uplift_pct": 5,
+      "notes": "Lunar Hijri — verify annually; morning prayer + feast load."
+    },
+    {
+      "id": "eid_adha",
+      "name": "Eid al-Adha",
+      "date_rule": { "kind": "islamic", "name": "eid_adha" },
+      "applicable_states": "all",
+      "default_uplift_pct": 4,
+      "notes": "Lunar Hijri — verify annually."
+    },
+    {
+      "id": "christmas_ny",
+      "name": "Christmas / New Year",
+      "date_rule": { "kind": "range", "start_month": 12, "start_day": 24, "end_month": 1, "end_day": 2 },
+      "applicable_states": "all",
+      "default_uplift_pct": 5,
+      "notes": "Commercial lighting and hospitality peaks in metros."
+    },
+    {
+      "id": "republic_day",
+      "name": "Republic Day",
+      "date_rule": { "kind": "fixed", "month": 1, "day": 26 },
+      "applicable_states": "all",
+      "default_uplift_pct": 3,
+      "notes": "Parade + event load; Delhi NCR strongest."
+    },
+    {
+      "id": "independence_day",
+      "name": "Independence Day",
+      "date_rule": { "kind": "fixed", "month": 8, "day": 15 },
+      "applicable_states": "all",
+      "default_uplift_pct": 3,
+      "notes": "Morning ceremonies; modest residential uplift."
+    },
+    {
+      "id": "baisakhi",
+      "name": "Baisakhi",
+      "date_rule": { "kind": "fixed", "month": 4, "day": 13 },
+      "applicable_states": ["Punjab", "Haryana", "Himachal Pradesh", "Chandigarh"],
+      "default_uplift_pct": 5,
+      "notes": "Regional harvest festival."
+    },
+    {
+      "id": "bihu",
+      "name": "Bohag Bihu",
+      "date_rule": { "kind": "fixed", "month": 4, "day": 14 },
+      "applicable_states": ["Assam", "Arunachal Pradesh", "Meghalaya"],
+      "default_uplift_pct": 6,
+      "notes": "Assamese New Year."
+    },
+    {
+      "id": "ugadi_gudi_padwa",
+      "name": "Ugadi / Gudi Padwa",
+      "date_rule": { "kind": "hindu_lunar", "approx_month": 3, "approx_day": 22, "duration_days": 1 },
+      "applicable_states": ["Andhra Pradesh", "Telangana", "Karnataka", "Maharashtra"],
+      "default_uplift_pct": 4,
+      "notes": "Lunar Chaitra — update yearly."
+    }
+  ],
+  "lunar_overrides": {
+    "2026": {
+      "diwali": { "start": "2026-11-08", "end": "2026-11-12" },
+      "holi": { "start": "2026-03-03", "end": "2026-03-04" },
+      "navratri_durga_puja": { "start": "2026-10-11", "end": "2026-10-19" },
+      "ganesh_chaturthi": { "start": "2026-09-14", "end": "2026-09-24" },
+      "onam": { "start": "2026-08-25", "end": "2026-09-03" },
+      "eid_fitr": { "start": "2026-03-20", "end": "2026-03-21" },
+      "eid_adha": { "start": "2026-05-27", "end": "2026-05-28" },
+      "ugadi_gudi_padwa": { "start": "2026-03-19", "end": "2026-03-19" }
+    },
+    "2027": {
+      "diwali": { "start": "2027-10-29", "end": "2027-11-02" },
+      "holi": { "start": "2027-03-22", "end": "2027-03-23" },
+      "navratri_durga_puja": { "start": "2027-10-01", "end": "2027-10-09" },
+      "ganesh_chaturthi": { "start": "2027-09-04", "end": "2027-09-14" },
+      "onam": { "start": "2027-08-15", "end": "2027-08-24" },
+      "eid_fitr": { "start": "2027-03-10", "end": "2027-03-11" },
+      "eid_adha": { "start": "2027-05-16", "end": "2027-05-17" },
+      "ugadi_gudi_padwa": { "start": "2027-04-07", "end": "2027-04-07" }
+    }
+  }
+}

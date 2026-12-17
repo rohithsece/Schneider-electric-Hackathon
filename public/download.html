@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Download Feeder Flexibility Bar Graph</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: #f1f5f9;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      box-sizing: border-box;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+      border: 1px solid #e2e8f0;
+      padding: 32px;
+      max-width: 900px;
+      width: 100%;
+      text-align: center;
+    }
+    h1 {
+      margin-top: 0;
+      color: #0f172a;
+      font-size: 24px;
+      font-weight: 800;
+    }
+    p {
+      color: #64748b;
+      font-size: 15px;
+      margin-bottom: 24px;
+    }
+    .preview-container {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 28px;
+      box-shadow: inset 0 2px 4px rgba(0,0,0,0.02);
+    }
+    .preview-container img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      display: block;
+    }
+    .btn-group {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 28px;
+      font-size: 15px;
+      font-weight: 700;
+      border-radius: 10px;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s ease;
+    }
+    .btn-primary {
+      background: #2563eb;
+      color: #ffffff;
+    }
+    .btn-primary:hover {
+      background: #1d4ed8;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+    }
+    .btn-secondary {
+      background: #0f172a;
+      color: #ffffff;
+    }
+    .btn-secondary:hover {
+      background: #334155;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.3);
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Feeder Flexibility Bar Graph</h1>
+    <p>Pure vector graphic with white background and exact feeder-by-feeder calculations.</p>
+    
+    <div class="preview-container">
+      <img id="chartImg" src="/demand-response-bar-graph.svg" alt="Bar Graph Preview">
+    </div>
+
+    <div class="btn-group">
+      <a class="btn btn-primary" href="/demand-response-bar-graph.svg" download="demand-response-bar-graph.svg">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+        Download SVG (Vector / Infinite Zoom)
+      </a>
+      <button class="btn btn-secondary" onclick="downloadPNG()">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+        Download High-Res PNG (3000px Ultra HD)
+      </button>
+    </div>
+  </div>
+
+  <canvas id="hiddenCanvas" style="display:none;"></canvas>
+
+  <script>
+    async function downloadPNG() {
+      const img = new Image();
+      img.src = '/demand-response-bar-graph.svg?' + Date.now();
+      await img.decode();
+
+      const canvas = document.getElementById('hiddenCanvas');
+      const scale = 2.5; // 3000 x 1850 px
+      canvas.width = 1200 * scale;
+      canvas.height = 740 * scale;
+
+      const ctx = canvas.getContext('2d');
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+
+      const link = document.createElement('a');
+      link.download = 'demand-response-bar-graph.png';
+      link.href = canvas.toDataURL('image/png', 1.0);
+      link.click();
+    }
+  </script>
+</body>
+</html>

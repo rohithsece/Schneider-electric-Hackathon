@@ -1,0 +1,5817 @@
+{
+  "schema_version": 1,
+  "title": "India grid architecture",
+  "description": "Simulated five-region DC teaching network. All sample ratings and circuit paths are editable estimates. DC branches are lossless; equipment losses use an iterative nodal accounting approximation. Transformer banks and consumer clusters are aggregates.",
+  "layers": [
+    {
+      "id": "generation",
+      "name": "Generation & storage",
+      "color": "#40db9b"
+    },
+    {
+      "id": "gsu",
+      "name": "Generator step-up \u00b7 GSU",
+      "color": "#4fd4d3"
+    },
+    {
+      "id": "national",
+      "name": "National transmission",
+      "color": "#b987ff"
+    },
+    {
+      "id": "state",
+      "name": "Regional / state transmission",
+      "color": "#688dff"
+    },
+    {
+      "id": "subtransmission",
+      "name": "Sub-transmission",
+      "color": "#2ad2e3"
+    },
+    {
+      "id": "distribution",
+      "name": "Primary distribution",
+      "color": "#f5ac55"
+    },
+    {
+      "id": "transformers",
+      "name": "Local step-down transformers",
+      "color": "#f0d36a"
+    },
+    {
+      "id": "consumers",
+      "name": "Consumers",
+      "color": "#ed83bb"
+    },
+    {
+      "id": "control",
+      "name": "Dispatch & control",
+      "color": "#9ab1ce"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "coal",
+      "name": "Coal",
+      "layer": "generation",
+      "type": "coal",
+      "region": "Western",
+      "state": "Chhattisgarh",
+      "longitude": 82.7,
+      "latitude": 22.35,
+      "estimated": true,
+      "source": "Editable demonstration scenario. Ratings and positions are estimates; not an actual plant or circuit.",
+      "offline": false,
+      "max_release_MW": 300,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 300,
+      "max_absorb_MW": 0,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        10,
+        25
+      ],
+      "losses_pct": 1,
+      "rated_MVA": 350,
+      "power_factor": 0.95,
+      "mode": "release",
+      "requested_MW": 250
+    },
+    {
+      "id": "gas",
+      "name": "Gas",
+      "layer": "generation",
+      "type": "gas",
+      "region": "Western",
+      "state": "Gujarat",
+      "longitude": 72.6,
+      "latitude": 22.3,
+      "estimated": true,
+      "source": "Editable demonstration scenario. Ratings and positions are estimates; not an actual plant or circuit.",
+      "offline": false,
+      "max_release_MW": 300,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 300,
+      "max_absorb_MW": 0,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        10,
+        25
+      ],
+      "losses_pct": 1,
+      "rated_MVA": 350,
+      "power_factor": 0.95,
+      "mode": "release",
+      "requested_MW": 250
+    },
+    {
+      "id": "nuclear",
+      "name": "Nuclear",
+      "layer": "generation",
+      "type": "nuclear",
+      "region": "Northern",
+      "state": "Rajasthan",
+      "longitude": 75.6,
+      "latitude": 24.9,
+      "estimated": true,
+      "source": "Editable demonstration scenario. Ratings and positions are estimates; not an actual plant or circuit.",
+      "offline": false,
+      "max_release_MW": 300,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 300,
+      "max_absorb_MW": 0,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        10,
+        25
+      ],
+      "losses_pct": 1,
+      "rated_MVA": 350,
+      "power_factor": 0.95,
+      "mode": "release",
+      "requested_MW": 250
+    },
+    {
+      "id": "hydro",
+      "name": "Large hydro",
+      "layer": "generation",
+      "type": "hydro",
+      "region": "Northern",
+      "state": "Uttarakhand",
+      "longitude": 78.5,
+      "latitude": 30.4,
+      "estimated": true,
+      "source": "Editable demonstration scenario. Ratings and positions are estimates; not an actual plant or circuit.",
+      "offline": false,
+      "max_release_MW": 300,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 300,
+      "max_absorb_MW": 0,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        10,
+        25
+      ],
+      "losses_pct": 1,
+      "rated_MVA": 350,
+      "power_factor": 0.95,
+      "mode": "release",
+      "requested_MW": 250
+    },
+    {
+      "id": "pumped",
+      "name": "Pumped-storage hydro",
+      "layer": "generation",
+      "type": "pumped",
+      "region": "Eastern",
+      "state": "West Bengal",
+      "longitude": 86.1,
+      "latitude": 23.2,
+      "estimated": true,
+      "source": "Editable demonstration scenario. Ratings and positions are estimates; not an actual plant or circuit.",
+      "offline": false,
+      "max_release_MW": 80,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 80,
+      "max_absorb_MW": 80,
+      "min_absorb_MW": 0,
+      "capacity_MWh": 240,
+      "state_of_charge_pct": 60,
+      "round_trip_efficiency": 0.81,
+      "voltage_kV_range": [
+        10,
+        25
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 84.21052631578948,
+      "power_factor": 0.95,
+      "mode": "release",
+      "requested_MW": 30
+    },
+    {
+      "id": "solar",
+      "name": "Solar",
+      "layer": "generation",
+      "type": "solar",
+      "region": "Northern",
+      "state": "Rajasthan",
+      "longitude": 71.9,
+      "latitude": 27.5,
+      "estimated": true,
+      "source": "Editable demonstration scenario. Ratings and positions are estimates; not an actual plant or circuit.",
+      "offline": false,
+      "max_release_MW": 300,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 300,
+      "max_absorb_MW": 0,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        10,
+        25
+      ],
+      "losses_pct": 1,
+      "rated_MVA": 350,
+      "power_factor": 0.95,
+      "mode": "release",
+      "requested_MW": 250
+    },
+    {
+      "id": "wind",
+      "name": "Wind",
+      "layer": "generation",
+      "type": "wind",
+      "region": "Southern",
+      "state": "Tamil Nadu",
+      "longitude": 77.55,
+      "latitude": 8.3,
+      "estimated": true,
+      "source": "Editable demonstration scenario. Ratings and positions are estimates; not an actual plant or circuit.",
+      "offline": false,
+      "max_release_MW": 300,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 300,
+      "max_absorb_MW": 0,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        10,
+        25
+      ],
+      "losses_pct": 1,
+      "rated_MVA": 350,
+      "power_factor": 0.95,
+      "mode": "release",
+      "requested_MW": 250
+    },
+    {
+      "id": "biomass",
+      "name": "Biomass",
+      "layer": "generation",
+      "type": "biomass",
+      "region": "Northern",
+      "state": "Punjab",
+      "longitude": 75.8,
+      "latitude": 30.9,
+      "estimated": true,
+      "source": "Editable demonstration scenario. Ratings and positions are estimates; not an actual plant or circuit.",
+      "offline": false,
+      "max_release_MW": 300,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 300,
+      "max_absorb_MW": 0,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        10,
+        25
+      ],
+      "losses_pct": 1,
+      "rated_MVA": 350,
+      "power_factor": 0.95,
+      "mode": "release",
+      "requested_MW": 250
+    },
+    {
+      "id": "small-hydro",
+      "name": "Small hydro",
+      "layer": "generation",
+      "type": "small-hydro",
+      "region": "North-Eastern",
+      "state": "Meghalaya",
+      "longitude": 91.9,
+      "latitude": 25.5,
+      "estimated": true,
+      "source": "Editable demonstration scenario. Ratings and positions are estimates; not an actual plant or circuit.",
+      "offline": false,
+      "max_release_MW": 300,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 300,
+      "max_absorb_MW": 0,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        10,
+        25
+      ],
+      "losses_pct": 1,
+      "rated_MVA": 350,
+      "power_factor": 0.95,
+      "mode": "release",
+      "requested_MW": 250
+    },
+    {
+      "id": "bess",
+      "name": "BESS",
+      "layer": "generation",
+      "type": "bess",
+      "region": "Southern",
+      "state": "Karnataka",
+      "longitude": 77.6,
+      "latitude": 13,
+      "estimated": true,
+      "source": "Editable demonstration scenario. Ratings and positions are estimates; not an actual plant or circuit.",
+      "offline": false,
+      "max_release_MW": 70,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 70,
+      "max_absorb_MW": 70,
+      "min_absorb_MW": 0,
+      "capacity_MWh": 140,
+      "state_of_charge_pct": 60,
+      "round_trip_efficiency": 0.81,
+      "voltage_kV_range": [
+        10,
+        25
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 73.6842105263158,
+      "power_factor": 0.95,
+      "mode": "charge",
+      "requested_MW": 20
+    },
+    {
+      "id": "nldc",
+      "name": "National LDC",
+      "layer": "control",
+      "type": "control",
+      "region": "National",
+      "state": "Delhi",
+      "longitude": 77.2,
+      "latitude": 28.6,
+      "estimated": true,
+      "source": "Editable demonstration scenario. Ratings and positions are estimates; not an actual plant or circuit.",
+      "offline": false,
+      "max_release_MW": 0,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1,
+      "max_absorb_MW": 0,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0,
+        0
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 0.0,
+      "power_factor": 0.95,
+      "mode": "release",
+      "requested_MW": 0
+    },
+    {
+      "id": "rldc-0",
+      "name": "Northern RLDC",
+      "layer": "control",
+      "type": "control",
+      "region": "Northern",
+      "state": "Delhi",
+      "longitude": 77.2,
+      "latitude": 28.6,
+      "estimated": true,
+      "source": "Editable demonstration scenario. Ratings and positions are estimates; not an actual plant or circuit.",
+      "offline": false,
+      "max_release_MW": 0,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1,
+      "max_absorb_MW": 0,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0,
+        0
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 0.0,
+      "power_factor": 0.95,
+      "mode": "release",
+      "requested_MW": 0
+    },
+    {
+      "id": "sldc-0",
+      "name": "Delhi SLDC (example)",
+      "layer": "control",
+      "type": "control",
+      "region": "Northern",
+      "state": "Delhi",
+      "longitude": 77.2,
+      "latitude": 28.6,
+      "estimated": true,
+      "source": "Editable demonstration scenario. Ratings and positions are estimates; not an actual plant or circuit.",
+      "offline": false,
+      "max_release_MW": 0,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1,
+      "max_absorb_MW": 0,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0,
+        0
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 0.0,
+      "power_factor": 0.95,
+      "mode": "release",
+      "requested_MW": 0
+    },
+    {
+      "id": "rldc-1",
+      "name": "Western RLDC",
+      "layer": "control",
+      "type": "control",
+      "region": "Western",
+      "state": "Maharashtra",
+      "longitude": 72.9,
+      "latitude": 19.1,
+      "estimated": true,
+      "source": "Editable demonstration scenario. Ratings and positions are estimates; not an actual plant or circuit.",
+      "offline": false,
+      "max_release_MW": 0,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1,
+      "max_absorb_MW": 0,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0,
+        0
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 0.0,
+      "power_factor": 0.95,
+      "mode": "release",
+      "requested_MW": 0
+    },
+    {
+      "id": "sldc-1",
+      "name": "Maharashtra SLDC (example)",
+      "layer": "control",
+      "type": "control",
+      "region": "Western",
+      "state": "Maharashtra",
+      "longitude": 72.9,
+      "latitude": 19.1,
+      "estimated": true,
+      "source": "Editable demonstration scenario. Ratings and positions are estimates; not an actual plant or circuit.",
+      "offline": false,
+      "max_release_MW": 0,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1,
+      "max_absorb_MW": 0,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0,
+        0
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 0.0,
+      "power_factor": 0.95,
+      "mode": "release",
+      "requested_MW": 0
+    },
+    {
+      "id": "rldc-2",
+      "name": "Southern RLDC",
+      "layer": "control",
+      "type": "control",
+      "region": "Southern",
+      "state": "Karnataka",
+      "longitude": 77.6,
+      "latitude": 13,
+      "estimated": true,
+      "source": "Editable demonstration scenario. Ratings and positions are estimates; not an actual plant or circuit.",
+      "offline": false,
+      "max_release_MW": 0,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1,
+      "max_absorb_MW": 0,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0,
+        0
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 0.0,
+      "power_factor": 0.95,
+      "mode": "release",
+      "requested_MW": 0
+    },
+    {
+      "id": "sldc-2",
+      "name": "Karnataka SLDC (example)",
+      "layer": "control",
+      "type": "control",
+      "region": "Southern",
+      "state": "Karnataka",
+      "longitude": 77.6,
+      "latitude": 13,
+      "estimated": true,
+      "source": "Editable demonstration scenario. Ratings and positions are estimates; not an actual plant or circuit.",
+      "offline": false,
+      "max_release_MW": 0,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1,
+      "max_absorb_MW": 0,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0,
+        0
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 0.0,
+      "power_factor": 0.95,
+      "mode": "release",
+      "requested_MW": 0
+    },
+    {
+      "id": "rldc-3",
+      "name": "Eastern RLDC",
+      "layer": "control",
+      "type": "control",
+      "region": "Eastern",
+      "state": "West Bengal",
+      "longitude": 88.4,
+      "latitude": 22.6,
+      "estimated": true,
+      "source": "Editable demonstration scenario. Ratings and positions are estimates; not an actual plant or circuit.",
+      "offline": false,
+      "max_release_MW": 0,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1,
+      "max_absorb_MW": 0,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0,
+        0
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 0.0,
+      "power_factor": 0.95,
+      "mode": "release",
+      "requested_MW": 0
+    },
+    {
+      "id": "sldc-3",
+      "name": "West Bengal SLDC (example)",
+      "layer": "control",
+      "type": "control",
+      "region": "Eastern",
+      "state": "West Bengal",
+      "longitude": 88.4,
+      "latitude": 22.6,
+      "estimated": true,
+      "source": "Editable demonstration scenario. Ratings and positions are estimates; not an actual plant or circuit.",
+      "offline": false,
+      "max_release_MW": 0,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1,
+      "max_absorb_MW": 0,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0,
+        0
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 0.0,
+      "power_factor": 0.95,
+      "mode": "release",
+      "requested_MW": 0
+    },
+    {
+      "id": "rldc-4",
+      "name": "North-Eastern RLDC",
+      "layer": "control",
+      "type": "control",
+      "region": "North-Eastern",
+      "state": "Meghalaya",
+      "longitude": 91.9,
+      "latitude": 25.6,
+      "estimated": true,
+      "source": "Editable demonstration scenario. Ratings and positions are estimates; not an actual plant or circuit.",
+      "offline": false,
+      "max_release_MW": 0,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1,
+      "max_absorb_MW": 0,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0,
+        0
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 0.0,
+      "power_factor": 0.95,
+      "mode": "release",
+      "requested_MW": 0
+    },
+    {
+      "id": "sldc-4",
+      "name": "Meghalaya SLDC (example)",
+      "layer": "control",
+      "type": "control",
+      "region": "North-Eastern",
+      "state": "Meghalaya",
+      "longitude": 91.9,
+      "latitude": 25.6,
+      "estimated": true,
+      "source": "Editable demonstration scenario. Ratings and positions are estimates; not an actual plant or circuit.",
+      "offline": false,
+      "max_release_MW": 0,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1,
+      "max_absorb_MW": 0,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0,
+        0
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 0.0,
+      "power_factor": 0.95,
+      "mode": "release",
+      "requested_MW": 0
+    },
+    {
+      "id": "r0-gsu",
+      "name": "Northern GSU",
+      "layer": "gsu",
+      "type": "transformer",
+      "region": "Northern",
+      "state": "Rajasthan",
+      "longitude": 74.6,
+      "latitude": 28.4,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        31.349999999999998,
+        34.65
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r0-765",
+      "name": "Northern 765 kV bank",
+      "layer": "national",
+      "type": "transformer",
+      "region": "Northern",
+      "state": "Rajasthan",
+      "longitude": 75.0,
+      "latitude": 28.0,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        726.75,
+        803.25
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r0-400",
+      "name": "Northern 400 kV bank",
+      "layer": "national",
+      "type": "transformer",
+      "region": "Northern",
+      "state": "Rajasthan",
+      "longitude": 75.12,
+      "latitude": 27.87,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        380.0,
+        420.0
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r0-220",
+      "name": "Northern 220 kV bank",
+      "layer": "state",
+      "type": "transformer",
+      "region": "Northern",
+      "state": "Rajasthan",
+      "longitude": 75.24,
+      "latitude": 27.74,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        209.0,
+        231.0
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r0-132",
+      "name": "Northern 132 kV bank",
+      "layer": "state",
+      "type": "transformer",
+      "region": "Northern",
+      "state": "Rajasthan",
+      "longitude": 75.36,
+      "latitude": 27.61,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        125.39999999999999,
+        138.6
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r0-110",
+      "name": "Northern 110 kV bank",
+      "layer": "subtransmission",
+      "type": "transformer",
+      "region": "Northern",
+      "state": "Rajasthan",
+      "longitude": 75.48,
+      "latitude": 27.48,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        104.5,
+        115.5
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r0-66",
+      "name": "Northern 66 kV bank",
+      "layer": "subtransmission",
+      "type": "transformer",
+      "region": "Northern",
+      "state": "Rajasthan",
+      "longitude": 75.6,
+      "latitude": 27.35,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        62.699999999999996,
+        69.3
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r0-33",
+      "name": "Northern 33 kV bank",
+      "layer": "distribution",
+      "type": "transformer",
+      "region": "Northern",
+      "state": "Rajasthan",
+      "longitude": 75.72,
+      "latitude": 27.22,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        31.349999999999998,
+        34.65
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r0-11",
+      "name": "Northern 11 kV bank",
+      "layer": "distribution",
+      "type": "transformer",
+      "region": "Northern",
+      "state": "Rajasthan",
+      "longitude": 75.84,
+      "latitude": 27.09,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        10.45,
+        11.55
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r0-0.415",
+      "name": "Northern 0.415 kV bank",
+      "layer": "transformers",
+      "type": "transformer",
+      "region": "Northern",
+      "state": "Rajasthan",
+      "longitude": 75.96,
+      "latitude": 26.96,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r0-residential",
+      "name": "Northern residential",
+      "layer": "consumers",
+      "type": "residential",
+      "region": "Northern",
+      "state": "Rajasthan",
+      "longitude": 76.0,
+      "latitude": 26.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 45
+    },
+    {
+      "id": "r0-commercial",
+      "name": "Northern commercial",
+      "layer": "consumers",
+      "type": "commercial",
+      "region": "Northern",
+      "state": "Rajasthan",
+      "longitude": 76.04,
+      "latitude": 26.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 30
+    },
+    {
+      "id": "r0-industrial",
+      "name": "Northern industrial",
+      "layer": "consumers",
+      "type": "industrial",
+      "region": "Northern",
+      "state": "Rajasthan",
+      "longitude": 76.08,
+      "latitude": 26.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 70
+    },
+    {
+      "id": "r0-agricultural",
+      "name": "Northern agricultural",
+      "layer": "consumers",
+      "type": "agricultural",
+      "region": "Northern",
+      "state": "Rajasthan",
+      "longitude": 76.12,
+      "latitude": 26.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 25
+    },
+    {
+      "id": "r0-railways",
+      "name": "Northern railways",
+      "layer": "consumers",
+      "type": "railways",
+      "region": "Northern",
+      "state": "Rajasthan",
+      "longitude": 76.16,
+      "latitude": 26.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 20
+    },
+    {
+      "id": "r0-ev",
+      "name": "Northern ev",
+      "layer": "consumers",
+      "type": "ev",
+      "region": "Northern",
+      "state": "Rajasthan",
+      "longitude": 76.2,
+      "latitude": 26.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 10
+    },
+    {
+      "id": "r1-gsu",
+      "name": "Western GSU",
+      "layer": "gsu",
+      "type": "transformer",
+      "region": "Western",
+      "state": "Maharashtra",
+      "longitude": 75.6,
+      "latitude": 22.4,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        31.349999999999998,
+        34.65
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r1-765",
+      "name": "Western 765 kV bank",
+      "layer": "national",
+      "type": "transformer",
+      "region": "Western",
+      "state": "Maharashtra",
+      "longitude": 76.0,
+      "latitude": 22.0,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        726.75,
+        803.25
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r1-400",
+      "name": "Western 400 kV bank",
+      "layer": "national",
+      "type": "transformer",
+      "region": "Western",
+      "state": "Maharashtra",
+      "longitude": 76.12,
+      "latitude": 21.87,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        380.0,
+        420.0
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r1-220",
+      "name": "Western 220 kV bank",
+      "layer": "state",
+      "type": "transformer",
+      "region": "Western",
+      "state": "Maharashtra",
+      "longitude": 76.24,
+      "latitude": 21.74,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        209.0,
+        231.0
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r1-132",
+      "name": "Western 132 kV bank",
+      "layer": "state",
+      "type": "transformer",
+      "region": "Western",
+      "state": "Maharashtra",
+      "longitude": 76.36,
+      "latitude": 21.61,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        125.39999999999999,
+        138.6
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r1-110",
+      "name": "Western 110 kV bank",
+      "layer": "subtransmission",
+      "type": "transformer",
+      "region": "Western",
+      "state": "Maharashtra",
+      "longitude": 76.48,
+      "latitude": 21.48,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        104.5,
+        115.5
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r1-66",
+      "name": "Western 66 kV bank",
+      "layer": "subtransmission",
+      "type": "transformer",
+      "region": "Western",
+      "state": "Maharashtra",
+      "longitude": 76.6,
+      "latitude": 21.35,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        62.699999999999996,
+        69.3
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r1-33",
+      "name": "Western 33 kV bank",
+      "layer": "distribution",
+      "type": "transformer",
+      "region": "Western",
+      "state": "Maharashtra",
+      "longitude": 76.72,
+      "latitude": 21.22,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        31.349999999999998,
+        34.65
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r1-11",
+      "name": "Western 11 kV bank",
+      "layer": "distribution",
+      "type": "transformer",
+      "region": "Western",
+      "state": "Maharashtra",
+      "longitude": 76.84,
+      "latitude": 21.09,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        10.45,
+        11.55
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r1-0.44",
+      "name": "Western 0.44 kV bank",
+      "layer": "transformers",
+      "type": "transformer",
+      "region": "Western",
+      "state": "Maharashtra",
+      "longitude": 76.96,
+      "latitude": 20.96,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.418,
+        0.462
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r1-residential",
+      "name": "Western residential",
+      "layer": "consumers",
+      "type": "residential",
+      "region": "Western",
+      "state": "Maharashtra",
+      "longitude": 77.0,
+      "latitude": 20.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 45
+    },
+    {
+      "id": "r1-commercial",
+      "name": "Western commercial",
+      "layer": "consumers",
+      "type": "commercial",
+      "region": "Western",
+      "state": "Maharashtra",
+      "longitude": 77.04,
+      "latitude": 20.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 30
+    },
+    {
+      "id": "r1-industrial",
+      "name": "Western industrial",
+      "layer": "consumers",
+      "type": "industrial",
+      "region": "Western",
+      "state": "Maharashtra",
+      "longitude": 77.08,
+      "latitude": 20.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 70
+    },
+    {
+      "id": "r1-agricultural",
+      "name": "Western agricultural",
+      "layer": "consumers",
+      "type": "agricultural",
+      "region": "Western",
+      "state": "Maharashtra",
+      "longitude": 77.12,
+      "latitude": 20.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 25
+    },
+    {
+      "id": "r1-railways",
+      "name": "Western railways",
+      "layer": "consumers",
+      "type": "railways",
+      "region": "Western",
+      "state": "Maharashtra",
+      "longitude": 77.16,
+      "latitude": 20.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 20
+    },
+    {
+      "id": "r1-ev",
+      "name": "Western ev",
+      "layer": "consumers",
+      "type": "ev",
+      "region": "Western",
+      "state": "Maharashtra",
+      "longitude": 77.2,
+      "latitude": 20.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 10
+    },
+    {
+      "id": "r2-gsu",
+      "name": "Southern GSU",
+      "layer": "gsu",
+      "type": "transformer",
+      "region": "Southern",
+      "state": "Tamil Nadu",
+      "longitude": 77.6,
+      "latitude": 13.4,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        31.349999999999998,
+        34.65
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r2-765",
+      "name": "Southern 765 kV bank",
+      "layer": "national",
+      "type": "transformer",
+      "region": "Southern",
+      "state": "Tamil Nadu",
+      "longitude": 78.0,
+      "latitude": 13.0,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        726.75,
+        803.25
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r2-400",
+      "name": "Southern 400 kV bank",
+      "layer": "national",
+      "type": "transformer",
+      "region": "Southern",
+      "state": "Tamil Nadu",
+      "longitude": 78.12,
+      "latitude": 12.87,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        380.0,
+        420.0
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r2-220",
+      "name": "Southern 220 kV bank",
+      "layer": "state",
+      "type": "transformer",
+      "region": "Southern",
+      "state": "Tamil Nadu",
+      "longitude": 78.24,
+      "latitude": 12.74,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        209.0,
+        231.0
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r2-132",
+      "name": "Southern 132 kV bank",
+      "layer": "state",
+      "type": "transformer",
+      "region": "Southern",
+      "state": "Tamil Nadu",
+      "longitude": 78.36,
+      "latitude": 12.61,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        125.39999999999999,
+        138.6
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r2-110",
+      "name": "Southern 110 kV bank",
+      "layer": "subtransmission",
+      "type": "transformer",
+      "region": "Southern",
+      "state": "Tamil Nadu",
+      "longitude": 78.48,
+      "latitude": 12.48,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        104.5,
+        115.5
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r2-66",
+      "name": "Southern 66 kV bank",
+      "layer": "subtransmission",
+      "type": "transformer",
+      "region": "Southern",
+      "state": "Tamil Nadu",
+      "longitude": 78.6,
+      "latitude": 12.35,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        62.699999999999996,
+        69.3
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r2-33",
+      "name": "Southern 33 kV bank",
+      "layer": "distribution",
+      "type": "transformer",
+      "region": "Southern",
+      "state": "Tamil Nadu",
+      "longitude": 78.72,
+      "latitude": 12.22,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        31.349999999999998,
+        34.65
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r2-11",
+      "name": "Southern 11 kV bank",
+      "layer": "distribution",
+      "type": "transformer",
+      "region": "Southern",
+      "state": "Tamil Nadu",
+      "longitude": 78.84,
+      "latitude": 12.09,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        10.45,
+        11.55
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r2-0.415",
+      "name": "Southern 0.415 kV bank",
+      "layer": "transformers",
+      "type": "transformer",
+      "region": "Southern",
+      "state": "Tamil Nadu",
+      "longitude": 78.96,
+      "latitude": 11.96,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r2-residential",
+      "name": "Southern residential",
+      "layer": "consumers",
+      "type": "residential",
+      "region": "Southern",
+      "state": "Tamil Nadu",
+      "longitude": 79.0,
+      "latitude": 11.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 45
+    },
+    {
+      "id": "r2-commercial",
+      "name": "Southern commercial",
+      "layer": "consumers",
+      "type": "commercial",
+      "region": "Southern",
+      "state": "Tamil Nadu",
+      "longitude": 79.04,
+      "latitude": 11.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 30
+    },
+    {
+      "id": "r2-industrial",
+      "name": "Southern industrial",
+      "layer": "consumers",
+      "type": "industrial",
+      "region": "Southern",
+      "state": "Tamil Nadu",
+      "longitude": 79.08,
+      "latitude": 11.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 70
+    },
+    {
+      "id": "r2-agricultural",
+      "name": "Southern agricultural",
+      "layer": "consumers",
+      "type": "agricultural",
+      "region": "Southern",
+      "state": "Tamil Nadu",
+      "longitude": 79.12,
+      "latitude": 11.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 25
+    },
+    {
+      "id": "r2-railways",
+      "name": "Southern railways",
+      "layer": "consumers",
+      "type": "railways",
+      "region": "Southern",
+      "state": "Tamil Nadu",
+      "longitude": 79.16,
+      "latitude": 11.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 20
+    },
+    {
+      "id": "r2-ev",
+      "name": "Southern ev",
+      "layer": "consumers",
+      "type": "ev",
+      "region": "Southern",
+      "state": "Tamil Nadu",
+      "longitude": 79.2,
+      "latitude": 11.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 10
+    },
+    {
+      "id": "r3-gsu",
+      "name": "Eastern GSU",
+      "layer": "gsu",
+      "type": "transformer",
+      "region": "Eastern",
+      "state": "West Bengal",
+      "longitude": 85.6,
+      "latitude": 24.4,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        31.349999999999998,
+        34.65
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r3-765",
+      "name": "Eastern 765 kV bank",
+      "layer": "national",
+      "type": "transformer",
+      "region": "Eastern",
+      "state": "West Bengal",
+      "longitude": 86.0,
+      "latitude": 24.0,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        726.75,
+        803.25
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r3-400",
+      "name": "Eastern 400 kV bank",
+      "layer": "national",
+      "type": "transformer",
+      "region": "Eastern",
+      "state": "West Bengal",
+      "longitude": 86.12,
+      "latitude": 23.87,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        380.0,
+        420.0
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r3-220",
+      "name": "Eastern 220 kV bank",
+      "layer": "state",
+      "type": "transformer",
+      "region": "Eastern",
+      "state": "West Bengal",
+      "longitude": 86.24,
+      "latitude": 23.74,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        209.0,
+        231.0
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r3-132",
+      "name": "Eastern 132 kV bank",
+      "layer": "state",
+      "type": "transformer",
+      "region": "Eastern",
+      "state": "West Bengal",
+      "longitude": 86.36,
+      "latitude": 23.61,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        125.39999999999999,
+        138.6
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r3-110",
+      "name": "Eastern 110 kV bank",
+      "layer": "subtransmission",
+      "type": "transformer",
+      "region": "Eastern",
+      "state": "West Bengal",
+      "longitude": 86.48,
+      "latitude": 23.48,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        104.5,
+        115.5
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r3-66",
+      "name": "Eastern 66 kV bank",
+      "layer": "subtransmission",
+      "type": "transformer",
+      "region": "Eastern",
+      "state": "West Bengal",
+      "longitude": 86.6,
+      "latitude": 23.35,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        62.699999999999996,
+        69.3
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r3-33",
+      "name": "Eastern 33 kV bank",
+      "layer": "distribution",
+      "type": "transformer",
+      "region": "Eastern",
+      "state": "West Bengal",
+      "longitude": 86.72,
+      "latitude": 23.22,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        31.349999999999998,
+        34.65
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r3-11",
+      "name": "Eastern 11 kV bank",
+      "layer": "distribution",
+      "type": "transformer",
+      "region": "Eastern",
+      "state": "West Bengal",
+      "longitude": 86.84,
+      "latitude": 23.09,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        10.45,
+        11.55
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r3-0.44",
+      "name": "Eastern 0.44 kV bank",
+      "layer": "transformers",
+      "type": "transformer",
+      "region": "Eastern",
+      "state": "West Bengal",
+      "longitude": 86.96,
+      "latitude": 22.96,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.418,
+        0.462
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r3-residential",
+      "name": "Eastern residential",
+      "layer": "consumers",
+      "type": "residential",
+      "region": "Eastern",
+      "state": "West Bengal",
+      "longitude": 87.0,
+      "latitude": 22.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 45
+    },
+    {
+      "id": "r3-commercial",
+      "name": "Eastern commercial",
+      "layer": "consumers",
+      "type": "commercial",
+      "region": "Eastern",
+      "state": "West Bengal",
+      "longitude": 87.04,
+      "latitude": 22.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 30
+    },
+    {
+      "id": "r3-industrial",
+      "name": "Eastern industrial",
+      "layer": "consumers",
+      "type": "industrial",
+      "region": "Eastern",
+      "state": "West Bengal",
+      "longitude": 87.08,
+      "latitude": 22.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 70
+    },
+    {
+      "id": "r3-agricultural",
+      "name": "Eastern agricultural",
+      "layer": "consumers",
+      "type": "agricultural",
+      "region": "Eastern",
+      "state": "West Bengal",
+      "longitude": 87.12,
+      "latitude": 22.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 25
+    },
+    {
+      "id": "r3-railways",
+      "name": "Eastern railways",
+      "layer": "consumers",
+      "type": "railways",
+      "region": "Eastern",
+      "state": "West Bengal",
+      "longitude": 87.16,
+      "latitude": 22.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 20
+    },
+    {
+      "id": "r3-ev",
+      "name": "Eastern ev",
+      "layer": "consumers",
+      "type": "ev",
+      "region": "Eastern",
+      "state": "West Bengal",
+      "longitude": 87.2,
+      "latitude": 22.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 10
+    },
+    {
+      "id": "r4-gsu",
+      "name": "North-Eastern GSU",
+      "layer": "gsu",
+      "type": "transformer",
+      "region": "North-Eastern",
+      "state": "Assam",
+      "longitude": 92.6,
+      "latitude": 26.4,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        31.349999999999998,
+        34.65
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r4-765",
+      "name": "North-Eastern 765 kV bank",
+      "layer": "national",
+      "type": "transformer",
+      "region": "North-Eastern",
+      "state": "Assam",
+      "longitude": 93.0,
+      "latitude": 26.0,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        726.75,
+        803.25
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r4-400",
+      "name": "North-Eastern 400 kV bank",
+      "layer": "national",
+      "type": "transformer",
+      "region": "North-Eastern",
+      "state": "Assam",
+      "longitude": 93.12,
+      "latitude": 25.87,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        380.0,
+        420.0
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r4-220",
+      "name": "North-Eastern 220 kV bank",
+      "layer": "state",
+      "type": "transformer",
+      "region": "North-Eastern",
+      "state": "Assam",
+      "longitude": 93.24,
+      "latitude": 25.74,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        209.0,
+        231.0
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r4-132",
+      "name": "North-Eastern 132 kV bank",
+      "layer": "state",
+      "type": "transformer",
+      "region": "North-Eastern",
+      "state": "Assam",
+      "longitude": 93.36,
+      "latitude": 25.61,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        125.39999999999999,
+        138.6
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r4-110",
+      "name": "North-Eastern 110 kV bank",
+      "layer": "subtransmission",
+      "type": "transformer",
+      "region": "North-Eastern",
+      "state": "Assam",
+      "longitude": 93.48,
+      "latitude": 25.48,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        104.5,
+        115.5
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r4-66",
+      "name": "North-Eastern 66 kV bank",
+      "layer": "subtransmission",
+      "type": "transformer",
+      "region": "North-Eastern",
+      "state": "Assam",
+      "longitude": 93.6,
+      "latitude": 25.35,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        62.699999999999996,
+        69.3
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r4-33",
+      "name": "North-Eastern 33 kV bank",
+      "layer": "distribution",
+      "type": "transformer",
+      "region": "North-Eastern",
+      "state": "Assam",
+      "longitude": 93.72,
+      "latitude": 25.22,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        31.349999999999998,
+        34.65
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r4-11",
+      "name": "North-Eastern 11 kV bank",
+      "layer": "distribution",
+      "type": "transformer",
+      "region": "North-Eastern",
+      "state": "Assam",
+      "longitude": 93.84,
+      "latitude": 25.09,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        10.45,
+        11.55
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r4-0.415",
+      "name": "North-Eastern 0.415 kV bank",
+      "layer": "transformers",
+      "type": "transformer",
+      "region": "North-Eastern",
+      "state": "Assam",
+      "longitude": 93.96,
+      "latitude": 24.96,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r4-residential",
+      "name": "North-Eastern residential",
+      "layer": "consumers",
+      "type": "residential",
+      "region": "North-Eastern",
+      "state": "Assam",
+      "longitude": 94.0,
+      "latitude": 24.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 45
+    },
+    {
+      "id": "r4-commercial",
+      "name": "North-Eastern commercial",
+      "layer": "consumers",
+      "type": "commercial",
+      "region": "North-Eastern",
+      "state": "Assam",
+      "longitude": 94.04,
+      "latitude": 24.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 30
+    },
+    {
+      "id": "r4-industrial",
+      "name": "North-Eastern industrial",
+      "layer": "consumers",
+      "type": "industrial",
+      "region": "North-Eastern",
+      "state": "Assam",
+      "longitude": 94.08,
+      "latitude": 24.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 70
+    },
+    {
+      "id": "r4-agricultural",
+      "name": "North-Eastern agricultural",
+      "layer": "consumers",
+      "type": "agricultural",
+      "region": "North-Eastern",
+      "state": "Assam",
+      "longitude": 94.12,
+      "latitude": 24.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 25
+    },
+    {
+      "id": "r4-railways",
+      "name": "North-Eastern railways",
+      "layer": "consumers",
+      "type": "railways",
+      "region": "North-Eastern",
+      "state": "Assam",
+      "longitude": 94.16,
+      "latitude": 24.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 20
+    },
+    {
+      "id": "r4-ev",
+      "name": "North-Eastern ev",
+      "layer": "consumers",
+      "type": "ev",
+      "region": "North-Eastern",
+      "state": "Assam",
+      "longitude": 94.2,
+      "latitude": 24.7,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 250,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 250,
+      "max_absorb_MW": 250,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        0.39425,
+        0.43574999999999997
+      ],
+      "losses_pct": 0,
+      "rated_MVA": 250,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 10
+    },
+    {
+      "id": "r0-800",
+      "name": "Northern \u00b1800 kV converter",
+      "layer": "national",
+      "type": "hvdc",
+      "region": "Northern",
+      "state": "Rajasthan",
+      "longitude": 75.22,
+      "latitude": 27.970000000000002,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        760,
+        840
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r1-800",
+      "name": "Western \u00b1800 kV converter",
+      "layer": "national",
+      "type": "hvdc",
+      "region": "Western",
+      "state": "Maharashtra",
+      "longitude": 76.22,
+      "latitude": 21.970000000000002,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        760,
+        840
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r2-800",
+      "name": "Southern \u00b1800 kV converter",
+      "layer": "national",
+      "type": "hvdc",
+      "region": "Southern",
+      "state": "Tamil Nadu",
+      "longitude": 78.22,
+      "latitude": 12.969999999999999,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        760,
+        840
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r3-800",
+      "name": "Eastern \u00b1800 kV converter",
+      "layer": "national",
+      "type": "hvdc",
+      "region": "Eastern",
+      "state": "West Bengal",
+      "longitude": 86.22,
+      "latitude": 23.970000000000002,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        760,
+        840
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    },
+    {
+      "id": "r4-800",
+      "name": "North-Eastern \u00b1800 kV converter",
+      "layer": "national",
+      "type": "hvdc",
+      "region": "North-Eastern",
+      "state": "Assam",
+      "longitude": 93.22,
+      "latitude": 25.970000000000002,
+      "estimated": true,
+      "source": "Simulated teaching network. Coordinates, ratings and topology are estimates, not a verified asset inventory.",
+      "offline": false,
+      "max_release_MW": 1800,
+      "min_stable_MW": 0,
+      "ramp_rate_MW_per_min": 1800,
+      "max_absorb_MW": 1800,
+      "min_absorb_MW": 0,
+      "capacity_MWh": null,
+      "state_of_charge_pct": null,
+      "round_trip_efficiency": null,
+      "voltage_kV_range": [
+        760,
+        840
+      ],
+      "losses_pct": 0.15,
+      "rated_MVA": 1800,
+      "power_factor": 1,
+      "mode": "release",
+      "requested_MW": 1800
+    }
+  ],
+  "media": {
+    "solar": {
+      "url": "/images/solar.jpg",
+      "credit": "American Public Power Association / Unsplash · Indiana, USA",
+      "source": "https://unsplash.com/photos/solar-panels-on-green-field-513dBrMJ_5w",
+      "kind": "photo",
+      "captured_at": null
+    },
+    "wind": {
+      "url": "/images/wind.jpg",
+      "credit": "Priyansh Patidar / Unsplash · Penukonda, India",
+      "source": "https://unsplash.com/photos/wind-turbines-stand-tall-in-a-dry-grassy-field-TPWEROGxvGQ",
+      "kind": "photo",
+      "captured_at": null
+    },
+    "hydro": {
+      "url": "/images/hydro.jpg",
+      "credit": "Satluj Hydroelectric Project / CEA Registry · Himachal Pradesh, India",
+      "source": "https://cea.nic.in/hydro-registry",
+      "kind": "photo",
+      "captured_at": null
+    },
+    "biomass": {
+      "url": "/images/biomass.jpg",
+      "credit": "Bio-Energy & Cogeneration Facility / MNRE · Punjab & Maharashtra, India",
+      "source": "https://mnre.gov.in/bio-energy",
+      "kind": "photo",
+      "captured_at": null
+    }
+  },
+  "network": {
+    "base_MVA": 100,
+    "lines": [
+      {
+        "id": "r0-gsu--r0-765",
+        "name": "Northern GSU \u2192 Northern 765 kV bank",
+        "to": "r0-765",
+        "kind": "transformer",
+        "voltage_kV": 765,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            74.6,
+            28.4
+          ],
+          [
+            75.0,
+            28.0
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r0-gsu"
+      },
+      {
+        "id": "r0-765--r0-400",
+        "name": "Northern 765 kV bank \u2192 Northern 400 kV bank",
+        "to": "r0-400",
+        "kind": "transformer",
+        "voltage_kV": 765.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            75.0,
+            28.0
+          ],
+          [
+            75.12,
+            27.87
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r0-765"
+      },
+      {
+        "id": "r0-400--r0-220",
+        "name": "Northern 400 kV bank \u2192 Northern 220 kV bank",
+        "to": "r0-220",
+        "kind": "transformer",
+        "voltage_kV": 400.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            75.12,
+            27.87
+          ],
+          [
+            75.24,
+            27.74
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r0-400"
+      },
+      {
+        "id": "r0-220--r0-132",
+        "name": "Northern 220 kV bank \u2192 Northern 132 kV bank",
+        "to": "r0-132",
+        "kind": "transformer",
+        "voltage_kV": 220.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            75.24,
+            27.74
+          ],
+          [
+            75.36,
+            27.61
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r0-220"
+      },
+      {
+        "id": "r0-132--r0-110",
+        "name": "Northern 132 kV bank \u2192 Northern 110 kV bank",
+        "to": "r0-110",
+        "kind": "transformer",
+        "voltage_kV": 132.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            75.36,
+            27.61
+          ],
+          [
+            75.48,
+            27.48
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r0-132"
+      },
+      {
+        "id": "r0-110--r0-66",
+        "name": "Northern 110 kV bank \u2192 Northern 66 kV bank",
+        "to": "r0-66",
+        "kind": "transformer",
+        "voltage_kV": 110.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            75.48,
+            27.48
+          ],
+          [
+            75.6,
+            27.35
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r0-110"
+      },
+      {
+        "id": "r0-66--r0-33",
+        "name": "Northern 66 kV bank \u2192 Northern 33 kV bank",
+        "to": "r0-33",
+        "kind": "transformer",
+        "voltage_kV": 66.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            75.6,
+            27.35
+          ],
+          [
+            75.72,
+            27.22
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r0-66"
+      },
+      {
+        "id": "r0-33--r0-11",
+        "name": "Northern 33 kV bank \u2192 Northern 11 kV bank",
+        "to": "r0-11",
+        "kind": "transformer",
+        "voltage_kV": 33.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            75.72,
+            27.22
+          ],
+          [
+            75.84,
+            27.09
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r0-33"
+      },
+      {
+        "id": "r0-11--r0-0.415",
+        "name": "Northern 11 kV bank \u2192 Northern 0.415 kV bank",
+        "to": "r0-0.415",
+        "kind": "transformer",
+        "voltage_kV": 11.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            75.84,
+            27.09
+          ],
+          [
+            75.96,
+            26.96
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r0-11"
+      },
+      {
+        "id": "r0-0.415--r0-residential",
+        "name": "Northern 0.415 kV bank \u2192 Northern residential",
+        "to": "r0-residential",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            75.96,
+            26.96
+          ],
+          [
+            76.0,
+            26.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r0-0.415"
+      },
+      {
+        "id": "r0-0.415--r0-commercial",
+        "name": "Northern 0.415 kV bank \u2192 Northern commercial",
+        "to": "r0-commercial",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            75.96,
+            26.96
+          ],
+          [
+            76.04,
+            26.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r0-0.415"
+      },
+      {
+        "id": "r0-0.415--r0-industrial",
+        "name": "Northern 0.415 kV bank \u2192 Northern industrial",
+        "to": "r0-industrial",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            75.96,
+            26.96
+          ],
+          [
+            76.08,
+            26.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r0-0.415"
+      },
+      {
+        "id": "r0-0.415--r0-agricultural",
+        "name": "Northern 0.415 kV bank \u2192 Northern agricultural",
+        "to": "r0-agricultural",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            75.96,
+            26.96
+          ],
+          [
+            76.12,
+            26.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r0-0.415"
+      },
+      {
+        "id": "r0-0.415--r0-railways",
+        "name": "Northern 0.415 kV bank \u2192 Northern railways",
+        "to": "r0-railways",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            75.96,
+            26.96
+          ],
+          [
+            76.16,
+            26.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r0-0.415"
+      },
+      {
+        "id": "r0-0.415--r0-ev",
+        "name": "Northern 0.415 kV bank \u2192 Northern ev",
+        "to": "r0-ev",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            75.96,
+            26.96
+          ],
+          [
+            76.2,
+            26.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r0-0.415"
+      },
+      {
+        "id": "r1-gsu--r1-765",
+        "name": "Western GSU \u2192 Western 765 kV bank",
+        "to": "r1-765",
+        "kind": "transformer",
+        "voltage_kV": 765,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            75.6,
+            22.4
+          ],
+          [
+            76.0,
+            22.0
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r1-gsu"
+      },
+      {
+        "id": "r1-765--r1-400",
+        "name": "Western 765 kV bank \u2192 Western 400 kV bank",
+        "to": "r1-400",
+        "kind": "transformer",
+        "voltage_kV": 765.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            76.0,
+            22.0
+          ],
+          [
+            76.12,
+            21.87
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r1-765"
+      },
+      {
+        "id": "r1-400--r1-220",
+        "name": "Western 400 kV bank \u2192 Western 220 kV bank",
+        "to": "r1-220",
+        "kind": "transformer",
+        "voltage_kV": 400.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            76.12,
+            21.87
+          ],
+          [
+            76.24,
+            21.74
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r1-400"
+      },
+      {
+        "id": "r1-220--r1-132",
+        "name": "Western 220 kV bank \u2192 Western 132 kV bank",
+        "to": "r1-132",
+        "kind": "transformer",
+        "voltage_kV": 220.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            76.24,
+            21.74
+          ],
+          [
+            76.36,
+            21.61
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r1-220"
+      },
+      {
+        "id": "r1-132--r1-110",
+        "name": "Western 132 kV bank \u2192 Western 110 kV bank",
+        "to": "r1-110",
+        "kind": "transformer",
+        "voltage_kV": 132.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            76.36,
+            21.61
+          ],
+          [
+            76.48,
+            21.48
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r1-132"
+      },
+      {
+        "id": "r1-110--r1-66",
+        "name": "Western 110 kV bank \u2192 Western 66 kV bank",
+        "to": "r1-66",
+        "kind": "transformer",
+        "voltage_kV": 110.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            76.48,
+            21.48
+          ],
+          [
+            76.6,
+            21.35
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r1-110"
+      },
+      {
+        "id": "r1-66--r1-33",
+        "name": "Western 66 kV bank \u2192 Western 33 kV bank",
+        "to": "r1-33",
+        "kind": "transformer",
+        "voltage_kV": 66.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            76.6,
+            21.35
+          ],
+          [
+            76.72,
+            21.22
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r1-66"
+      },
+      {
+        "id": "r1-33--r1-11",
+        "name": "Western 33 kV bank \u2192 Western 11 kV bank",
+        "to": "r1-11",
+        "kind": "transformer",
+        "voltage_kV": 33.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            76.72,
+            21.22
+          ],
+          [
+            76.84,
+            21.09
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r1-33"
+      },
+      {
+        "id": "r1-11--r1-0.44",
+        "name": "Western 11 kV bank \u2192 Western 0.44 kV bank",
+        "to": "r1-0.44",
+        "kind": "transformer",
+        "voltage_kV": 11.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            76.84,
+            21.09
+          ],
+          [
+            76.96,
+            20.96
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r1-11"
+      },
+      {
+        "id": "r1-0.44--r1-residential",
+        "name": "Western 0.44 kV bank \u2192 Western residential",
+        "to": "r1-residential",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            76.96,
+            20.96
+          ],
+          [
+            77.0,
+            20.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r1-0.44"
+      },
+      {
+        "id": "r1-0.44--r1-commercial",
+        "name": "Western 0.44 kV bank \u2192 Western commercial",
+        "to": "r1-commercial",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            76.96,
+            20.96
+          ],
+          [
+            77.04,
+            20.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r1-0.44"
+      },
+      {
+        "id": "r1-0.44--r1-industrial",
+        "name": "Western 0.44 kV bank \u2192 Western industrial",
+        "to": "r1-industrial",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            76.96,
+            20.96
+          ],
+          [
+            77.08,
+            20.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r1-0.44"
+      },
+      {
+        "id": "r1-0.44--r1-agricultural",
+        "name": "Western 0.44 kV bank \u2192 Western agricultural",
+        "to": "r1-agricultural",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            76.96,
+            20.96
+          ],
+          [
+            77.12,
+            20.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r1-0.44"
+      },
+      {
+        "id": "r1-0.44--r1-railways",
+        "name": "Western 0.44 kV bank \u2192 Western railways",
+        "to": "r1-railways",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            76.96,
+            20.96
+          ],
+          [
+            77.16,
+            20.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r1-0.44"
+      },
+      {
+        "id": "r1-0.44--r1-ev",
+        "name": "Western 0.44 kV bank \u2192 Western ev",
+        "to": "r1-ev",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            76.96,
+            20.96
+          ],
+          [
+            77.2,
+            20.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r1-0.44"
+      },
+      {
+        "id": "r2-gsu--r2-765",
+        "name": "Southern GSU \u2192 Southern 765 kV bank",
+        "to": "r2-765",
+        "kind": "transformer",
+        "voltage_kV": 765,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            77.6,
+            13.4
+          ],
+          [
+            78.0,
+            13.0
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r2-gsu"
+      },
+      {
+        "id": "r2-765--r2-400",
+        "name": "Southern 765 kV bank \u2192 Southern 400 kV bank",
+        "to": "r2-400",
+        "kind": "transformer",
+        "voltage_kV": 765.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            78.0,
+            13.0
+          ],
+          [
+            78.12,
+            12.87
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r2-765"
+      },
+      {
+        "id": "r2-400--r2-220",
+        "name": "Southern 400 kV bank \u2192 Southern 220 kV bank",
+        "to": "r2-220",
+        "kind": "transformer",
+        "voltage_kV": 400.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            78.12,
+            12.87
+          ],
+          [
+            78.24,
+            12.74
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r2-400"
+      },
+      {
+        "id": "r2-220--r2-132",
+        "name": "Southern 220 kV bank \u2192 Southern 132 kV bank",
+        "to": "r2-132",
+        "kind": "transformer",
+        "voltage_kV": 220.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            78.24,
+            12.74
+          ],
+          [
+            78.36,
+            12.61
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r2-220"
+      },
+      {
+        "id": "r2-132--r2-110",
+        "name": "Southern 132 kV bank \u2192 Southern 110 kV bank",
+        "to": "r2-110",
+        "kind": "transformer",
+        "voltage_kV": 132.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            78.36,
+            12.61
+          ],
+          [
+            78.48,
+            12.48
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r2-132"
+      },
+      {
+        "id": "r2-110--r2-66",
+        "name": "Southern 110 kV bank \u2192 Southern 66 kV bank",
+        "to": "r2-66",
+        "kind": "transformer",
+        "voltage_kV": 110.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            78.48,
+            12.48
+          ],
+          [
+            78.6,
+            12.35
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r2-110"
+      },
+      {
+        "id": "r2-66--r2-33",
+        "name": "Southern 66 kV bank \u2192 Southern 33 kV bank",
+        "to": "r2-33",
+        "kind": "transformer",
+        "voltage_kV": 66.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            78.6,
+            12.35
+          ],
+          [
+            78.72,
+            12.22
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r2-66"
+      },
+      {
+        "id": "r2-33--r2-11",
+        "name": "Southern 33 kV bank \u2192 Southern 11 kV bank",
+        "to": "r2-11",
+        "kind": "transformer",
+        "voltage_kV": 33.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            78.72,
+            12.22
+          ],
+          [
+            78.84,
+            12.09
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r2-33"
+      },
+      {
+        "id": "r2-11--r2-0.415",
+        "name": "Southern 11 kV bank \u2192 Southern 0.415 kV bank",
+        "to": "r2-0.415",
+        "kind": "transformer",
+        "voltage_kV": 11.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            78.84,
+            12.09
+          ],
+          [
+            78.96,
+            11.96
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r2-11"
+      },
+      {
+        "id": "r2-0.415--r2-residential",
+        "name": "Southern 0.415 kV bank \u2192 Southern residential",
+        "to": "r2-residential",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            78.96,
+            11.96
+          ],
+          [
+            79.0,
+            11.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r2-0.415"
+      },
+      {
+        "id": "r2-0.415--r2-commercial",
+        "name": "Southern 0.415 kV bank \u2192 Southern commercial",
+        "to": "r2-commercial",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            78.96,
+            11.96
+          ],
+          [
+            79.04,
+            11.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r2-0.415"
+      },
+      {
+        "id": "r2-0.415--r2-industrial",
+        "name": "Southern 0.415 kV bank \u2192 Southern industrial",
+        "to": "r2-industrial",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            78.96,
+            11.96
+          ],
+          [
+            79.08,
+            11.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r2-0.415"
+      },
+      {
+        "id": "r2-0.415--r2-agricultural",
+        "name": "Southern 0.415 kV bank \u2192 Southern agricultural",
+        "to": "r2-agricultural",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            78.96,
+            11.96
+          ],
+          [
+            79.12,
+            11.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r2-0.415"
+      },
+      {
+        "id": "r2-0.415--r2-railways",
+        "name": "Southern 0.415 kV bank \u2192 Southern railways",
+        "to": "r2-railways",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            78.96,
+            11.96
+          ],
+          [
+            79.16,
+            11.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r2-0.415"
+      },
+      {
+        "id": "r2-0.415--r2-ev",
+        "name": "Southern 0.415 kV bank \u2192 Southern ev",
+        "to": "r2-ev",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            78.96,
+            11.96
+          ],
+          [
+            79.2,
+            11.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r2-0.415"
+      },
+      {
+        "id": "r3-gsu--r3-765",
+        "name": "Eastern GSU \u2192 Eastern 765 kV bank",
+        "to": "r3-765",
+        "kind": "transformer",
+        "voltage_kV": 765,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            85.6,
+            24.4
+          ],
+          [
+            86.0,
+            24.0
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r3-gsu"
+      },
+      {
+        "id": "r3-765--r3-400",
+        "name": "Eastern 765 kV bank \u2192 Eastern 400 kV bank",
+        "to": "r3-400",
+        "kind": "transformer",
+        "voltage_kV": 765.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            86.0,
+            24.0
+          ],
+          [
+            86.12,
+            23.87
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r3-765"
+      },
+      {
+        "id": "r3-400--r3-220",
+        "name": "Eastern 400 kV bank \u2192 Eastern 220 kV bank",
+        "to": "r3-220",
+        "kind": "transformer",
+        "voltage_kV": 400.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            86.12,
+            23.87
+          ],
+          [
+            86.24,
+            23.74
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r3-400"
+      },
+      {
+        "id": "r3-220--r3-132",
+        "name": "Eastern 220 kV bank \u2192 Eastern 132 kV bank",
+        "to": "r3-132",
+        "kind": "transformer",
+        "voltage_kV": 220.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            86.24,
+            23.74
+          ],
+          [
+            86.36,
+            23.61
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r3-220"
+      },
+      {
+        "id": "r3-132--r3-110",
+        "name": "Eastern 132 kV bank \u2192 Eastern 110 kV bank",
+        "to": "r3-110",
+        "kind": "transformer",
+        "voltage_kV": 132.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            86.36,
+            23.61
+          ],
+          [
+            86.48,
+            23.48
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r3-132"
+      },
+      {
+        "id": "r3-110--r3-66",
+        "name": "Eastern 110 kV bank \u2192 Eastern 66 kV bank",
+        "to": "r3-66",
+        "kind": "transformer",
+        "voltage_kV": 110.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            86.48,
+            23.48
+          ],
+          [
+            86.6,
+            23.35
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r3-110"
+      },
+      {
+        "id": "r3-66--r3-33",
+        "name": "Eastern 66 kV bank \u2192 Eastern 33 kV bank",
+        "to": "r3-33",
+        "kind": "transformer",
+        "voltage_kV": 66.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            86.6,
+            23.35
+          ],
+          [
+            86.72,
+            23.22
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r3-66"
+      },
+      {
+        "id": "r3-33--r3-11",
+        "name": "Eastern 33 kV bank \u2192 Eastern 11 kV bank",
+        "to": "r3-11",
+        "kind": "transformer",
+        "voltage_kV": 33.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            86.72,
+            23.22
+          ],
+          [
+            86.84,
+            23.09
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r3-33"
+      },
+      {
+        "id": "r3-11--r3-0.44",
+        "name": "Eastern 11 kV bank \u2192 Eastern 0.44 kV bank",
+        "to": "r3-0.44",
+        "kind": "transformer",
+        "voltage_kV": 11.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            86.84,
+            23.09
+          ],
+          [
+            86.96,
+            22.96
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r3-11"
+      },
+      {
+        "id": "r3-0.44--r3-residential",
+        "name": "Eastern 0.44 kV bank \u2192 Eastern residential",
+        "to": "r3-residential",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            86.96,
+            22.96
+          ],
+          [
+            87.0,
+            22.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r3-0.44"
+      },
+      {
+        "id": "r3-0.44--r3-commercial",
+        "name": "Eastern 0.44 kV bank \u2192 Eastern commercial",
+        "to": "r3-commercial",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            86.96,
+            22.96
+          ],
+          [
+            87.04,
+            22.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r3-0.44"
+      },
+      {
+        "id": "r3-0.44--r3-industrial",
+        "name": "Eastern 0.44 kV bank \u2192 Eastern industrial",
+        "to": "r3-industrial",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            86.96,
+            22.96
+          ],
+          [
+            87.08,
+            22.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r3-0.44"
+      },
+      {
+        "id": "r3-0.44--r3-agricultural",
+        "name": "Eastern 0.44 kV bank \u2192 Eastern agricultural",
+        "to": "r3-agricultural",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            86.96,
+            22.96
+          ],
+          [
+            87.12,
+            22.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r3-0.44"
+      },
+      {
+        "id": "r3-0.44--r3-railways",
+        "name": "Eastern 0.44 kV bank \u2192 Eastern railways",
+        "to": "r3-railways",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            86.96,
+            22.96
+          ],
+          [
+            87.16,
+            22.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r3-0.44"
+      },
+      {
+        "id": "r3-0.44--r3-ev",
+        "name": "Eastern 0.44 kV bank \u2192 Eastern ev",
+        "to": "r3-ev",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            86.96,
+            22.96
+          ],
+          [
+            87.2,
+            22.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r3-0.44"
+      },
+      {
+        "id": "r4-gsu--r4-765",
+        "name": "North-Eastern GSU \u2192 North-Eastern 765 kV bank",
+        "to": "r4-765",
+        "kind": "transformer",
+        "voltage_kV": 765,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            92.6,
+            26.4
+          ],
+          [
+            93.0,
+            26.0
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r4-gsu"
+      },
+      {
+        "id": "r4-765--r4-400",
+        "name": "North-Eastern 765 kV bank \u2192 North-Eastern 400 kV bank",
+        "to": "r4-400",
+        "kind": "transformer",
+        "voltage_kV": 765.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            93.0,
+            26.0
+          ],
+          [
+            93.12,
+            25.87
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r4-765"
+      },
+      {
+        "id": "r4-400--r4-220",
+        "name": "North-Eastern 400 kV bank \u2192 North-Eastern 220 kV bank",
+        "to": "r4-220",
+        "kind": "transformer",
+        "voltage_kV": 400.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            93.12,
+            25.87
+          ],
+          [
+            93.24,
+            25.74
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r4-400"
+      },
+      {
+        "id": "r4-220--r4-132",
+        "name": "North-Eastern 220 kV bank \u2192 North-Eastern 132 kV bank",
+        "to": "r4-132",
+        "kind": "transformer",
+        "voltage_kV": 220.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            93.24,
+            25.74
+          ],
+          [
+            93.36,
+            25.61
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r4-220"
+      },
+      {
+        "id": "r4-132--r4-110",
+        "name": "North-Eastern 132 kV bank \u2192 North-Eastern 110 kV bank",
+        "to": "r4-110",
+        "kind": "transformer",
+        "voltage_kV": 132.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            93.36,
+            25.61
+          ],
+          [
+            93.48,
+            25.48
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r4-132"
+      },
+      {
+        "id": "r4-110--r4-66",
+        "name": "North-Eastern 110 kV bank \u2192 North-Eastern 66 kV bank",
+        "to": "r4-66",
+        "kind": "transformer",
+        "voltage_kV": 110.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            93.48,
+            25.48
+          ],
+          [
+            93.6,
+            25.35
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r4-110"
+      },
+      {
+        "id": "r4-66--r4-33",
+        "name": "North-Eastern 66 kV bank \u2192 North-Eastern 33 kV bank",
+        "to": "r4-33",
+        "kind": "transformer",
+        "voltage_kV": 66.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            93.6,
+            25.35
+          ],
+          [
+            93.72,
+            25.22
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r4-66"
+      },
+      {
+        "id": "r4-33--r4-11",
+        "name": "North-Eastern 33 kV bank \u2192 North-Eastern 11 kV bank",
+        "to": "r4-11",
+        "kind": "transformer",
+        "voltage_kV": 33.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            93.72,
+            25.22
+          ],
+          [
+            93.84,
+            25.09
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r4-33"
+      },
+      {
+        "id": "r4-11--r4-0.415",
+        "name": "North-Eastern 11 kV bank \u2192 North-Eastern 0.415 kV bank",
+        "to": "r4-0.415",
+        "kind": "transformer",
+        "voltage_kV": 11.0,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            93.84,
+            25.09
+          ],
+          [
+            93.96,
+            24.96
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r4-11"
+      },
+      {
+        "id": "r4-0.415--r4-residential",
+        "name": "North-Eastern 0.415 kV bank \u2192 North-Eastern residential",
+        "to": "r4-residential",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            93.96,
+            24.96
+          ],
+          [
+            94.0,
+            24.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r4-0.415"
+      },
+      {
+        "id": "r4-0.415--r4-commercial",
+        "name": "North-Eastern 0.415 kV bank \u2192 North-Eastern commercial",
+        "to": "r4-commercial",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            93.96,
+            24.96
+          ],
+          [
+            94.04,
+            24.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r4-0.415"
+      },
+      {
+        "id": "r4-0.415--r4-industrial",
+        "name": "North-Eastern 0.415 kV bank \u2192 North-Eastern industrial",
+        "to": "r4-industrial",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            93.96,
+            24.96
+          ],
+          [
+            94.08,
+            24.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r4-0.415"
+      },
+      {
+        "id": "r4-0.415--r4-agricultural",
+        "name": "North-Eastern 0.415 kV bank \u2192 North-Eastern agricultural",
+        "to": "r4-agricultural",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            93.96,
+            24.96
+          ],
+          [
+            94.12,
+            24.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r4-0.415"
+      },
+      {
+        "id": "r4-0.415--r4-railways",
+        "name": "North-Eastern 0.415 kV bank \u2192 North-Eastern railways",
+        "to": "r4-railways",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            93.96,
+            24.96
+          ],
+          [
+            94.16,
+            24.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r4-0.415"
+      },
+      {
+        "id": "r4-0.415--r4-ev",
+        "name": "North-Eastern 0.415 kV bank \u2192 North-Eastern ev",
+        "to": "r4-ev",
+        "kind": "ac",
+        "voltage_kV": 0.415,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            93.96,
+            24.96
+          ],
+          [
+            94.2,
+            24.7
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r4-0.415"
+      },
+      {
+        "id": "coal--r1-gsu",
+        "name": "Coal \u2192 Western GSU",
+        "to": "r1-gsu",
+        "kind": "ac",
+        "voltage_kV": 33,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            82.7,
+            22.35
+          ],
+          [
+            75.6,
+            22.4
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "coal"
+      },
+      {
+        "id": "gas--r1-gsu",
+        "name": "Gas \u2192 Western GSU",
+        "to": "r1-gsu",
+        "kind": "ac",
+        "voltage_kV": 33,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            72.6,
+            22.3
+          ],
+          [
+            75.6,
+            22.4
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "gas"
+      },
+      {
+        "id": "nuclear--r0-gsu",
+        "name": "Nuclear \u2192 Northern GSU",
+        "to": "r0-gsu",
+        "kind": "ac",
+        "voltage_kV": 33,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            75.6,
+            24.9
+          ],
+          [
+            74.6,
+            28.4
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "nuclear"
+      },
+      {
+        "id": "hydro--r0-gsu",
+        "name": "Large hydro \u2192 Northern GSU",
+        "to": "r0-gsu",
+        "kind": "ac",
+        "voltage_kV": 33,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            78.5,
+            30.4
+          ],
+          [
+            74.6,
+            28.4
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "hydro"
+      },
+      {
+        "id": "pumped--r3-gsu",
+        "name": "Pumped-storage hydro \u2192 Eastern GSU",
+        "to": "r3-gsu",
+        "kind": "ac",
+        "voltage_kV": 33,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            86.1,
+            23.2
+          ],
+          [
+            85.6,
+            24.4
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "pumped"
+      },
+      {
+        "id": "solar--r0-gsu",
+        "name": "Solar \u2192 Northern GSU",
+        "to": "r0-gsu",
+        "kind": "ac",
+        "voltage_kV": 33,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            71.9,
+            27.5
+          ],
+          [
+            74.6,
+            28.4
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "solar"
+      },
+      {
+        "id": "wind--r2-gsu",
+        "name": "Wind \u2192 Southern GSU",
+        "to": "r2-gsu",
+        "kind": "ac",
+        "voltage_kV": 33,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            77.55,
+            8.3
+          ],
+          [
+            77.6,
+            13.4
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "wind"
+      },
+      {
+        "id": "biomass--r0-gsu",
+        "name": "Biomass \u2192 Northern GSU",
+        "to": "r0-gsu",
+        "kind": "ac",
+        "voltage_kV": 33,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            75.8,
+            30.9
+          ],
+          [
+            74.6,
+            28.4
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "biomass"
+      },
+      {
+        "id": "small-hydro--r4-gsu",
+        "name": "Small hydro \u2192 North-Eastern GSU",
+        "to": "r4-gsu",
+        "kind": "ac",
+        "voltage_kV": 33,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            91.9,
+            25.5
+          ],
+          [
+            92.6,
+            26.4
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "small-hydro"
+      },
+      {
+        "id": "bess--r2-gsu",
+        "name": "BESS \u2192 Southern GSU",
+        "to": "r2-gsu",
+        "kind": "ac",
+        "voltage_kV": 33,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            77.6,
+            13
+          ],
+          [
+            77.6,
+            13.4
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "bess"
+      },
+      {
+        "id": "r0-765--r1-765",
+        "name": "Northern 765 kV bank \u2192 Western 765 kV bank",
+        "to": "r1-765",
+        "kind": "ac",
+        "voltage_kV": 765,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            75.0,
+            28.0
+          ],
+          [
+            76.0,
+            22.0
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r0-765"
+      },
+      {
+        "id": "r1-765--r2-765",
+        "name": "Western 765 kV bank \u2192 Southern 765 kV bank",
+        "to": "r2-765",
+        "kind": "ac",
+        "voltage_kV": 765,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            76.0,
+            22.0
+          ],
+          [
+            78.0,
+            13.0
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r1-765"
+      },
+      {
+        "id": "r2-765--r3-765",
+        "name": "Southern 765 kV bank \u2192 Eastern 765 kV bank",
+        "to": "r3-765",
+        "kind": "ac",
+        "voltage_kV": 765,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            78.0,
+            13.0
+          ],
+          [
+            86.0,
+            24.0
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r2-765"
+      },
+      {
+        "id": "r3-765--r4-765",
+        "name": "Eastern 765 kV bank \u2192 North-Eastern 765 kV bank",
+        "to": "r4-765",
+        "kind": "ac",
+        "voltage_kV": 765,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            86.0,
+            24.0
+          ],
+          [
+            93.0,
+            26.0
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r3-765"
+      },
+      {
+        "id": "r4-765--r0-765",
+        "name": "North-Eastern 765 kV bank \u2192 Northern 765 kV bank",
+        "to": "r0-765",
+        "kind": "ac",
+        "voltage_kV": 765,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            93.0,
+            26.0
+          ],
+          [
+            75.0,
+            28.0
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r4-765"
+      },
+      {
+        "id": "r0-400--r2-400",
+        "name": "Northern \u2013 Southern \u00b1800 kV simulated HVDC",
+        "to": "r2-800",
+        "kind": "hvdc",
+        "voltage_kV": 800,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 70,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            75.22,
+            27.970000000000002
+          ],
+          [
+            78.22,
+            12.969999999999999
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r0-800"
+      },
+      {
+        "id": "r1-400--r3-400",
+        "name": "Western \u2013 Eastern \u00b1800 kV simulated HVDC",
+        "to": "r3-800",
+        "kind": "hvdc",
+        "voltage_kV": 800,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 50,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            76.22,
+            21.970000000000002
+          ],
+          [
+            86.22,
+            23.970000000000002
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r1-800"
+      },
+      {
+        "id": "r4-400--r0-400",
+        "name": "North-Eastern \u2013 Northern \u00b1800 kV simulated HVDC",
+        "to": "r0-800",
+        "kind": "hvdc",
+        "voltage_kV": 800,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 40,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            93.22,
+            25.970000000000002
+          ],
+          [
+            75.22,
+            27.970000000000002
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r4-800"
+      },
+      {
+        "id": "r0-400--r0-800",
+        "name": "Northern converter AC connection",
+        "to": "r0-800",
+        "kind": "transformer",
+        "voltage_kV": 400,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            75.12,
+            27.87
+          ],
+          [
+            75.22,
+            27.970000000000002
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r0-400"
+      },
+      {
+        "id": "r1-400--r1-800",
+        "name": "Western converter AC connection",
+        "to": "r1-800",
+        "kind": "transformer",
+        "voltage_kV": 400,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            76.12,
+            21.87
+          ],
+          [
+            76.22,
+            21.970000000000002
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r1-400"
+      },
+      {
+        "id": "r2-400--r2-800",
+        "name": "Southern converter AC connection",
+        "to": "r2-800",
+        "kind": "transformer",
+        "voltage_kV": 400,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            78.12,
+            12.87
+          ],
+          [
+            78.22,
+            12.969999999999999
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r2-400"
+      },
+      {
+        "id": "r3-400--r3-800",
+        "name": "Eastern converter AC connection",
+        "to": "r3-800",
+        "kind": "transformer",
+        "voltage_kV": 400,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            86.12,
+            23.87
+          ],
+          [
+            86.22,
+            23.970000000000002
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r3-400"
+      },
+      {
+        "id": "r4-400--r4-800",
+        "name": "North-Eastern converter AC connection",
+        "to": "r4-800",
+        "kind": "transformer",
+        "voltage_kV": 400,
+        "reactance_pu": 0.04,
+        "rated_MVA": 1600,
+        "power_factor": 1,
+        "setpoint_MW": 0,
+        "offline": false,
+        "estimated": true,
+        "source": "Simulated circuit; not surveyed topology.",
+        "geometry": [
+          [
+            93.12,
+            25.87
+          ],
+          [
+            93.22,
+            25.970000000000002
+          ]
+        ],
+        "geometry_source": "simulated",
+        "from": "r4-400"
+      }
+    ]
+  }
+}

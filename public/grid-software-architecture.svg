@@ -1,0 +1,379 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" style="background:#090d16; font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;">
+  <defs>
+    <!-- Background Gradients -->
+    <radialGradient id="bgGlow" cx="50%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#14213d" stop-opacity="0.8"/>
+      <stop offset="60%" stop-color="#090d16" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#05070c" stop-opacity="1"/>
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00f2ff" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#00f2ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="purpleGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8a2be2" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#8a2be2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="emeraldGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Card Gradients -->
+    <linearGradient id="cardGradDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f2fe"/>
+      <stop offset="50%" stop-color="#4facfe"/>
+      <stop offset="100%" stop-color="#00c6ff"/>
+    </linearGradient>
+    
+    <!-- Accent Line Gradients -->
+    <linearGradient id="cyanLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f2fe"/>
+      <stop offset="100%" stop-color="#38ef7d"/>
+    </linearGradient>
+    <linearGradient id="purpleLine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00f2fe"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="dropShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+    <filter id="glowCyan" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <filter id="glowPurple" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+
+    <!-- Patterns -->
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.75" stroke-opacity="0.4"/>
+      <circle cx="40" cy="40" r="1" fill="#38bdf8" fill-opacity="0.2"/>
+    </pattern>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="1920" height="1080" fill="url(#bgGlow)"/>
+  <rect width="1920" height="1080" fill="url(#gridPattern)"/>
+
+  <!-- Ambient Glow Blobs -->
+  <circle cx="350" cy="300" r="300" fill="url(#cyanGlow)"/>
+  <circle cx="1000" cy="550" r="400" fill="url(#purpleGlow)"/>
+  <circle cx="1600" cy="400" r="350" fill="url(#emeraldGlow)"/>
+
+  <!-- ==================== HEADER BAR ==================== -->
+  <g transform="translate(80, 50)">
+    <!-- Brand / Title -->
+    <rect x="0" y="0" width="48" height="48" rx="12" fill="#0284c7" fill-opacity="0.2" stroke="#38bdf8" stroke-width="1.5"/>
+    <path d="M 24 10 L 34 22 L 26 22 L 28 38 L 16 24 L 23 24 Z" fill="#38bdf8"/>
+    
+    <text x="65" y="32" font-size="28" font-weight="800" fill="#ffffff" letter-spacing="0.5">
+      INDIA GRID EXPLORER <tspan fill="#38bdf8" font-weight="400">| System Architecture</tspan>
+    </text>
+    <text x="65" y="52" font-size="14" font-weight="500" fill="#94a3b8">
+      Target Endpoint: <tspan fill="#38bdf8">https://localhost:5173/grid</tspan> • Modules 1–5 Interactive Power Flow &amp; Geographic Simulation Lab
+    </text>
+
+    <!-- Status Badges -->
+    <g transform="translate(1420, 5)">
+      <rect x="0" y="0" width="130" height="32" rx="16" fill="#0f172a" stroke="#22c55e" stroke-width="1"/>
+      <circle cx="16" cy="16" r="4" fill="#22c55e" filter="url(#dropShadow)"/>
+      <text x="28" y="21" font-size="12" font-weight="600" fill="#4ade80">DC SIMULATION</text>
+      
+      <rect x="145" y="0" width="195" height="32" rx="16" fill="#0f172a" stroke="#38bdf8" stroke-width="1"/>
+      <circle cx="160" cy="16" r="4" fill="#38bdf8"/>
+      <text x="172" y="21" font-size="12" font-weight="600" fill="#7dd3fc">106 NODES / 98 BRANCHES</text>
+    </g>
+  </g>
+
+  <!-- ==================== LAYER 1: CLIENT PRESENTATION ==================== -->
+  <g transform="translate(80, 140)">
+    <!-- Container Box -->
+    <rect x="0" y="0" width="540" height="880" rx="20" fill="url(#cardGradDark)" stroke="#1e3a8a" stroke-width="1.5" filter="url(#dropShadow)"/>
+    <rect x="0" y="0" width="540" height="60" rx="20" fill="#1e293b" fill-opacity="0.6"/>
+    
+    <!-- Layer Header -->
+    <circle cx="35" cy="30" r="14" fill="#0284c7" fill-opacity="0.3"/>
+    <text x="35" y="35" font-size="14" font-weight="800" fill="#38bdf8" text-anchor="middle">01</text>
+    <text x="65" y="36" font-size="18" font-weight="700" fill="#f8fafc">PRESENTATION &amp; UI LAYER</text>
+    <text x="440" y="35" font-size="12" font-weight="600" fill="#38bdf8">Next.js / React 19</text>
+
+    <!-- Sub-component 1: 3D WebGL Canvas Scene -->
+    <g transform="translate(25, 80)">
+      <rect x="0" y="0" width="490" height="165" rx="12" fill="#0b1329" stroke="#334155" stroke-width="1"/>
+      <rect x="15" y="15" width="36" height="36" rx="8" fill="#0284c7" fill-opacity="0.2" stroke="#38bdf8" stroke-width="1"/>
+      <text x="33" y="38" font-size="16" font-weight="800" fill="#38bdf8" text-anchor="middle">3D</text>
+      <text x="62" y="32" font-size="16" font-weight="700" fill="#ffffff">3D WebGL Canvas Scene</text>
+      <text x="62" y="48" font-size="12" font-weight="500" fill="#64748b">app/grid/scene.tsx</text>
+
+      <path d="M 20 65 L 470 65" stroke="#1e293b" stroke-width="1"/>
+      
+      <text x="20" y="85" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">8 Electrical Layer Hierarchy:</tspan> 765 kV down to 415 V</text>
+      <text x="20" y="105" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">Stack Views:</tspan> Horizontal / Vertical isometric layers</text>
+      <text x="20" y="125" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">Interactive Controls:</tspan> Orbit, Pan, Fly-to State / Substation</text>
+      <text x="20" y="145" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">Dynamic Branch Shaders:</tspan> Animated GPU power flows</text>
+    </g>
+
+    <!-- Sub-component 2: Power Flow & Telemetry Inspector -->
+    <g transform="translate(25, 265)">
+      <rect x="0" y="0" width="490" height="175" rx="12" fill="#0b1329" stroke="#334155" stroke-width="1"/>
+      <rect x="15" y="15" width="36" height="36" rx="8" fill="#10b981" fill-opacity="0.2" stroke="#34d399" stroke-width="1"/>
+      <text x="33" y="38" font-size="16" font-weight="800" fill="#34d399" text-anchor="middle">Φ</text>
+      <text x="62" y="32" font-size="16" font-weight="700" fill="#ffffff">Power Flow &amp; Metrics Inspector</text>
+      <text x="62" y="48" font-size="12" font-weight="500" fill="#64748b">app/grid/power-flow.tsx</text>
+
+      <path d="M 20 65 L 470 65" stroke="#1e293b" stroke-width="1"/>
+      
+      <text x="20" y="85" font-size="12.5" fill="#94a3b8">• <tspan fill="#4ade80" font-weight="600">Source Tracing:</tspan> Green (Renewable) vs Cyan (Thermal/Mix)</text>
+      <text x="20" y="105" font-size="12.5" fill="#94a3b8">• <tspan fill="#f59e0b" font-weight="600">Storage Telemetry:</tspan> Gold (BESS / Pumped Hydro SOC)</text>
+      <text x="20" y="125" font-size="12.5" fill="#94a3b8">• <tspan fill="#f43f5e" font-weight="600">Overload Detection:</tspan> Visual pink alerts on capacity breach</text>
+      <text x="20" y="145" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">Nodal Loss Breakdown:</tspan> GSU &amp; Substation equipment loss</text>
+      <text x="20" y="165" font-size="12.5" fill="#94a3b8">• <tspan fill="#38bdf8" font-weight="600">Grid Frequency Dial:</tspan> Nominal 50.00 Hz operating band</text>
+    </g>
+
+    <!-- Sub-component 3: Geographic Flow Map -->
+    <g transform="translate(25, 460)">
+      <rect x="0" y="0" width="490" height="165" rx="12" fill="#0b1329" stroke="#334155" stroke-width="1"/>
+      <rect x="15" y="15" width="36" height="36" rx="8" fill="#8b5cf6" fill-opacity="0.2" stroke="#a78bfa" stroke-width="1"/>
+      <text x="33" y="38" font-size="16" font-weight="800" fill="#a78bfa" text-anchor="middle">&#9678;</text>
+      <text x="62" y="32" font-size="16" font-weight="700" fill="#ffffff">Geographic India Flow Map</text>
+      <text x="62" y="48" font-size="12" font-weight="500" fill="#64748b">app/grid/flow-map.tsx</text>
+
+      <path d="M 20 65 L 470 65" stroke="#1e293b" stroke-width="1"/>
+      
+      <text x="20" y="85" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">State Boundaries:</tspan> Bundled TopoJSON / GeoJSON paths</text>
+      <text x="20" y="105" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">Transmission Corridors:</tspan> &#177;800 kV HVDC &amp; 765/400 kV HVAC</text>
+      <text x="20" y="125" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">LOD Simplification:</tspan> Douglas–Peucker curve optimization</text>
+      <text x="20" y="145" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">Regional Transfers:</tspan> Inter-regional interchange vectors</text>
+    </g>
+
+    <!-- Sub-component 4: Replay & What-If HUD -->
+    <g transform="translate(25, 645)">
+      <rect x="0" y="0" width="490" height="205" rx="12" fill="#0b1329" stroke="#334155" stroke-width="1"/>
+      <rect x="15" y="15" width="36" height="36" rx="8" fill="#f59e0b" fill-opacity="0.2" stroke="#fbbf24" stroke-width="1"/>
+      <text x="33" y="38" font-size="16" font-weight="800" fill="#fbbf24" text-anchor="middle">&#9654;</text>
+      <text x="62" y="32" font-size="16" font-weight="700" fill="#ffffff">Replay &amp; What-If Scenario HUD</text>
+      <text x="62" y="48" font-size="12" font-weight="500" fill="#64748b">app/grid/page.tsx</text>
+
+      <path d="M 20 65 L 470 65" stroke="#1e293b" stroke-width="1"/>
+      
+      <text x="20" y="85" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">96 Quarter-Hour Steps:</tspan> 24-hr daily deterministic cycle</text>
+      <text x="20" y="105" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">SOC Accumulator:</tspan> Multi-interval storage continuity</text>
+      <text x="20" y="125" font-size="12.5" fill="#94a3b8">• <tspan fill="#f87171" font-weight="600">Contingency Tripping:</tspan> Branch outage perturbation</text>
+      <text x="20" y="145" font-size="12.5" fill="#38bdf8" font-weight="600">• Renewable Surge: <tspan fill="#94a3b8" font-weight="400">+1 GW Solar daytime injection</tspan></text>
+      <text x="20" y="165" font-size="12.5" fill="#fbbf24" font-weight="600">• Demand Stress: <tspan fill="#94a3b8" font-weight="400">+10% Load spike across all clusters</tspan></text>
+      <text x="20" y="185" font-size="12.5" fill="#34d399" font-weight="600">• Export Facility: <tspan fill="#94a3b8" font-weight="400">JSON Scenarios, CSV Flows, Canvas PNG</tspan></text>
+    </g>
+  </g>
+
+  <!-- ==================== LAYER 2: COMPUTATION & DC ENGINE ==================== -->
+  <g transform="translate(690, 140)">
+    <rect x="0" y="0" width="540" height="880" rx="20" fill="url(#cardGradDark)" stroke="#0284c7" stroke-width="1.5" filter="url(#dropShadow)"/>
+    <rect x="0" y="0" width="540" height="60" rx="20" fill="#1e293b" fill-opacity="0.6"/>
+    
+    <!-- Layer Header -->
+    <circle cx="35" cy="30" r="14" fill="#0284c7" fill-opacity="0.3"/>
+    <text x="35" y="35" font-size="14" font-weight="800" fill="#38bdf8" text-anchor="middle">02</text>
+    <text x="65" y="36" font-size="18" font-weight="700" fill="#f8fafc">SIMULATION &amp; SOLVER CORE</text>
+    <text x="420" y="35" font-size="12" font-weight="600" fill="#38bdf8">TypeScript Engine</text>
+
+    <!-- Sub-component 1: Sparse DC Power Flow Engine -->
+    <g transform="translate(25, 80)">
+      <rect x="0" y="0" width="490" height="225" rx="12" fill="#0b1329" stroke="#0284c7" stroke-width="1.2"/>
+      <rect x="15" y="15" width="36" height="36" rx="8" fill="#0284c7" fill-opacity="0.2" stroke="#38bdf8" stroke-width="1"/>
+      <text x="33" y="38" font-size="18" font-weight="800" fill="#38bdf8" text-anchor="middle">∇</text>
+      <text x="62" y="32" font-size="16" font-weight="700" fill="#ffffff">Sparse DC Power Flow Engine</text>
+      <text x="62" y="48" font-size="12" font-weight="500" fill="#64748b">lib/grid/dc.ts</text>
+
+      <path d="M 20 65 L 470 65" stroke="#1e293b" stroke-width="1"/>
+      
+      <rect x="20" y="75" width="450" height="40" rx="6" fill="#172554" stroke="#1d4ed8" stroke-width="1"/>
+      <text x="245" y="100" font-size="13" font-weight="700" fill="#93c5fd" text-anchor="middle" font-family="Courier, monospace">
+        P_ij = S_base × (θ_i - θ_j) / x_ij
+      </text>
+
+      <text x="20" y="135" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">AC Island Decomposition:</tspan> Independent reference angles (θ=0)</text>
+      <text x="20" y="155" font-size="12.5" fill="#94a3b8">• <tspan fill="#38bdf8" font-weight="600">Preconditioned Conjugate Gradient:</tspan> Fast iterative O(N) solve</text>
+      <text x="20" y="175" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">HVDC Active Schedules:</tspan> Fixed MW setpoints &amp; rating clamp</text>
+      <text x="20" y="195" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">Transformer Per-Unit Models:</tspan> Substation voltage level coupling</text>
+      <text x="20" y="215" font-size="12.5" fill="#f43f5e" font-weight="600">• Rating Check:</text>
+      <text x="110" y="215" font-size="12.5" fill="#94a3b8">Thermal MVA threshold verification &amp; overload flag</text>
+    </g>
+
+    <!-- Sub-component 2: Operations & Dispatch Orchestrator -->
+    <g transform="translate(25, 325)">
+      <rect x="0" y="0" width="490" height="195" rx="12" fill="#0b1329" stroke="#334155" stroke-width="1"/>
+      <rect x="15" y="15" width="36" height="36" rx="8" fill="#10b981" fill-opacity="0.2" stroke="#34d399" stroke-width="1"/>
+      <text x="33" y="38" font-size="16" font-weight="800" fill="#34d399" text-anchor="middle">&#8646;</text>
+      <text x="62" y="32" font-size="16" font-weight="700" fill="#ffffff">Operations &amp; Dispatch Logic</text>
+      <text x="62" y="48" font-size="12" font-weight="500" fill="#64748b">lib/grid/operations.ts</text>
+
+      <path d="M 20 65 L 470 65" stroke="#1e293b" stroke-width="1"/>
+      
+      <text x="20" y="85" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">Daily Demand Profiles:</tspan> Agricultural, Industrial, Domestic loads</text>
+      <text x="20" y="105" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">Solar / Wind Generation Curves:</tspan> Daylight &amp; seasonal shapes</text>
+      <text x="20" y="125" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">Thermal Baseload &amp; Ramping:</tspan> Coal/Gas min stable constraints</text>
+      <text x="20" y="145" font-size="12.5" fill="#94a3b8">• <tspan fill="#fbbf24" font-weight="600">BESS Storage Strategy:</tspan> Solar peak charge / Evening discharge</text>
+      <text x="20" y="165" font-size="12.5" fill="#94a3b8">• <tspan fill="#34d399" font-weight="600">Loss &amp; Conservation Audit:</tspan> &#8721;Input = &#8721;Output + Losses</text>
+      <text x="20" y="185" font-size="12.5" fill="#94a3b8">• <tspan fill="#a855f7" font-weight="600">External Adapter Contract:</tspan> Standard PowerFlowEngine interface</text>
+    </g>
+
+    <!-- Sub-component 3: Topology & Electrical Model -->
+    <g transform="translate(25, 540)">
+      <rect x="0" y="0" width="490" height="155" rx="12" fill="#0b1329" stroke="#334155" stroke-width="1"/>
+      <rect x="15" y="15" width="36" height="36" rx="8" fill="#6366f1" fill-opacity="0.2" stroke="#818cf8" stroke-width="1"/>
+      <text x="33" y="38" font-size="16" font-weight="800" fill="#818cf8" text-anchor="middle">≡</text>
+      <text x="62" y="32" font-size="16" font-weight="700" fill="#ffffff">Topology &amp; Node Capabilities</text>
+      <text x="62" y="48" font-size="12" font-weight="500" fill="#64748b">lib/grid/model.ts &amp; network.ts</text>
+
+      <path d="M 20 65 L 470 65" stroke="#1e293b" stroke-width="1"/>
+      
+      <text x="20" y="85" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">Node Schema:</tspan> ID, Voltage, Release/Absorb bounds, SOC, Mode</text>
+      <text x="20" y="105" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">Branch Schema:</tspan> Reactance (x_pu), Rated MVA, HVDC MW, Kind</text>
+      <text x="20" y="125" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">Plant Inventory Parser:</tspan> CSV import validation &amp; offline toggling</text>
+      <text x="20" y="145" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">Result Schema:</tspan> Bus angles, branch MW flows, island assignments</text>
+    </g>
+
+    <!-- Sub-component 4: Geometry & Tile Cache -->
+    <g transform="translate(25, 715)">
+      <rect x="0" y="0" width="490" height="135" rx="12" fill="#0b1329" stroke="#334155" stroke-width="1"/>
+      <rect x="15" y="15" width="36" height="36" rx="8" fill="#ec4899" fill-opacity="0.2" stroke="#f472b6" stroke-width="1"/>
+      <text x="33" y="38" font-size="16" font-weight="800" fill="#f472b6" text-anchor="middle">&#128506;</text>
+      <text x="62" y="32" font-size="16" font-weight="700" fill="#ffffff">Geometry &amp; Spatial Cache</text>
+      <text x="62" y="48" font-size="12" font-weight="500" fill="#64748b">lib/grid/geometry.ts</text>
+
+      <path d="M 20 65 L 470 65" stroke="#1e293b" stroke-width="1"/>
+      
+      <text x="20" y="85" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">India Spatial Bounding:</tspan> Latitude 5–38°N, Longitude 65–100°E</text>
+      <text x="20" y="105" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">Douglas–Peucker Epsilon Filter:</tspan> Multi-resolution polyline decimation</text>
+      <text x="20" y="125" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">Tile Indexing:</tspan> Dynamic indexed loading (up to 100 spatial tiles)</text>
+    </g>
+  </g>
+
+  <!-- ==================== LAYER 3: DATA & INTEGRATION ==================== -->
+  <g transform="translate(1300, 140)">
+    <rect x="0" y="0" width="540" height="880" rx="20" fill="url(#cardGradDark)" stroke="#10b981" stroke-width="1.5" filter="url(#dropShadow)"/>
+    <rect x="0" y="0" width="540" height="60" rx="20" fill="#1e293b" fill-opacity="0.6"/>
+    
+    <!-- Layer Header -->
+    <circle cx="35" cy="30" r="14" fill="#10b981" fill-opacity="0.3"/>
+    <text x="35" y="35" font-size="14" font-weight="800" fill="#34d399" text-anchor="middle">03</text>
+    <text x="65" y="36" font-size="18" font-weight="700" fill="#f8fafc">DATA &amp; INTEGRATION LAYER</text>
+    <text x="440" y="35" font-size="12" font-weight="600" fill="#34d399">Storage &amp; I/O</text>
+
+    <!-- Sub-component 1: Static Grid Database & Profiles -->
+    <g transform="translate(25, 80)">
+      <rect x="0" y="0" width="490" height="205" rx="12" fill="#0b1329" stroke="#334155" stroke-width="1"/>
+      <rect x="15" y="15" width="36" height="36" rx="8" fill="#10b981" fill-opacity="0.2" stroke="#34d399" stroke-width="1"/>
+      <text x="33" y="38" font-size="16" font-weight="800" fill="#34d399" text-anchor="middle">&#128452;</text>
+      <text x="62" y="32" font-size="16" font-weight="700" fill="#ffffff">Grid Baseline Configuration</text>
+      <text x="62" y="48" font-size="12" font-weight="500" fill="#64748b">public/data/grid-config.json</text>
+
+      <path d="M 20 65 L 470 65" stroke="#1e293b" stroke-width="1"/>
+      
+      <text x="20" y="85" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">Generation Fleet:</tspan> Coal, Gas, Nuclear, Hydro, Solar, Wind, BESS</text>
+      <text x="20" y="105" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">Transmission Corridors:</tspan> 5 ±800kV HVDC Converter Stations</text>
+      <text x="20" y="125" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">Substation Hierarchy:</tspan> 765/400/220/132/110/66/33/11 kV Banks</text>
+      <text x="20" y="145" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">Distribution Clusters:</tspan> 30 Agro, Industrial &amp; Urban centers</text>
+      <text x="20" y="165" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">State Topography:</tspan> 28 States &amp; 8 Union Territories</text>
+      <text x="20" y="185" font-size="12.5" fill="#38bdf8" font-weight="600">• Loss Parameters: <tspan fill="#94a3b8" font-weight="400">Step-up / step-down transformer efficiencies</tspan></text>
+    </g>
+
+    <!-- Sub-component 2: Server API & External Adapters -->
+    <g transform="translate(25, 305)">
+      <rect x="0" y="0" width="490" height="195" rx="12" fill="#0b1329" stroke="#334155" stroke-width="1"/>
+      <rect x="15" y="15" width="36" height="36" rx="8" fill="#0284c7" fill-opacity="0.2" stroke="#38bdf8" stroke-width="1"/>
+      <text x="33" y="38" font-size="16" font-weight="800" fill="#38bdf8" text-anchor="middle">⇔</text>
+      <text x="62" y="32" font-size="16" font-weight="700" fill="#ffffff">Server API &amp; Telemetry Bridge</text>
+      <text x="62" y="48" font-size="12" font-weight="500" fill="#64748b">app/api/grid/operations/route.ts</text>
+
+      <path d="M 20 65 L 470 65" stroke="#1e293b" stroke-width="1"/>
+      
+      <text x="20" y="85" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">Normalized REST API:</tspan> Scenario dispatch, telemetry snapshots</text>
+      <text x="20" y="105" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">NLDC / RLDC Hierarchy:</tspan> National &amp; 5 Regional load dispatch centres</text>
+      <text x="20" y="125" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">SLDC Sub-stations:</tspan> State Load Dispatch Center operational fixtures</text>
+      <text x="20" y="145" font-size="12.5" fill="#94a3b8">• <tspan fill="#a855f7" font-weight="600">Plug-in Power Engines:</tspan> MATPOWER / pandapower bridge hooks</text>
+      <text x="20" y="165" font-size="12.5" fill="#94a3b8">• <tspan fill="#34d399" font-weight="600">Secure Environment:</tspan> NEXT_PUBLIC_GRID_LAB_ENABLED guard</text>
+    </g>
+
+    <!-- Sub-component 3: OpenStreetMap Ingestion Pipeline -->
+    <g transform="translate(25, 520)">
+      <rect x="0" y="0" width="490" height="175" rx="12" fill="#0b1329" stroke="#334155" stroke-width="1"/>
+      <rect x="15" y="15" width="36" height="36" rx="8" fill="#f59e0b" fill-opacity="0.2" stroke="#fbbf24" stroke-width="1"/>
+      <text x="33" y="38" font-size="16" font-weight="800" fill="#fbbf24" text-anchor="middle">&#127760;</text>
+      <text x="62" y="32" font-size="16" font-weight="700" fill="#ffffff">OSM Overpass Ingestion</text>
+      <text x="62" y="48" font-size="12" font-weight="500" fill="#64748b">scripts/grid/fetch-osm.mjs</text>
+
+      <path d="M 20 65 L 470 65" stroke="#1e293b" stroke-width="1"/>
+      
+      <text x="20" y="85" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">Overpass API:</tspan> Bounded bbox coordinate extraction</text>
+      <text x="20" y="105" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">Voltage Filtering:</tspan> Power lines &amp; cables ≥ 33,000 V</text>
+      <text x="20" y="125" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">Local Cache Directory:</tspan> public/data/osm with 7-day TTL</text>
+      <text x="20" y="145" font-size="12.5" fill="#94a3b8">• <tspan fill="#e2e8f0" font-weight="600">ODbL Attribution:</tspan> Standard OSM license &amp; tag preservation</text>
+    </g>
+
+    <!-- Sub-component 4: File Export / Reporting Pipeline -->
+    <g transform="translate(25, 715)">
+      <rect x="0" y="0" width="490" height="135" rx="12" fill="#0b1329" stroke="#334155" stroke-width="1"/>
+      <rect x="15" y="15" width="36" height="36" rx="8" fill="#38bdf8" fill-opacity="0.2" stroke="#38bdf8" stroke-width="1"/>
+      <text x="33" y="38" font-size="16" font-weight="800" fill="#38bdf8" text-anchor="middle">&#128190;</text>
+      <text x="62" y="32" font-size="16" font-weight="700" fill="#ffffff">Import / Export Pipeline</text>
+      <text x="62" y="48" font-size="12" font-weight="500" fill="#64748b">lib/grid/import-export.ts</text>
+
+      <path d="M 20 65 L 470 65" stroke="#1e293b" stroke-width="1"/>
+      
+      <text x="20" y="85" font-size="12.5" fill="#94a3b8">• <tspan fill="#38bdf8" font-weight="600">JSON Scenarios:</tspan> Complete system state, topologies &amp; ratings</text>
+      <text x="20" y="105" font-size="12.5" fill="#34d399" font-weight="600">• CSV Power Flow: <tspan fill="#94a3b8" font-weight="400">Node telemetry, line MW, SOC, loss tables</tspan></text>
+      <text x="20" y="125" font-size="12.5" fill="#fbbf24" font-weight="600">• GeoJSON Vector: <tspan fill="#94a3b8" font-weight="400">Geospatial network solution with signed flows</tspan></text>
+    </g>
+  </g>
+
+  <!-- ==================== FLOW CONNECTOR ARROWS ==================== -->
+  <!-- Layer 1 <-> Layer 2 Connector -->
+  <g>
+    <path d="M 620 400 L 690 400" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="6,4"/>
+    <polygon points="690,400 680,394 680,406" fill="#38bdf8"/>
+    
+    <path d="M 690 420 L 620 420" stroke="#34d399" stroke-width="2.5" stroke-dasharray="6,4"/>
+    <polygon points="620,420 630,414 630,426" fill="#34d399"/>
+
+    <rect x="625" y="360" width="60" height="24" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-width="1"/>
+    <text x="655" y="376" font-size="10" font-weight="700" fill="#38bdf8" text-anchor="middle">SOLVE</text>
+
+    <rect x="625" y="435" width="60" height="24" rx="6" fill="#0f172a" stroke="#34d399" stroke-width="1"/>
+    <text x="655" y="451" font-size="10" font-weight="700" fill="#34d399" text-anchor="middle">RESULTS</text>
+  </g>
+
+  <!-- Layer 2 <-> Layer 3 Connector -->
+  <g>
+    <path d="M 1230 400 L 1300 400" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="6,4"/>
+    <polygon points="1300,400 1290,394 1290,406" fill="#38bdf8"/>
+    
+    <path d="M 1300 420 L 1230 420" stroke="#a78bfa" stroke-width="2.5" stroke-dasharray="6,4"/>
+    <polygon points="1230,420 1240,414 1240,426" fill="#a78bfa"/>
+
+    <rect x="1235" y="360" width="60" height="24" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-width="1"/>
+    <text x="1265" y="376" font-size="10" font-weight="700" fill="#38bdf8" text-anchor="middle">DATA</text>
+
+    <rect x="1235" y="435" width="60" height="24" rx="6" fill="#0f172a" stroke="#a78bfa" stroke-width="1"/>
+    <text x="1265" y="451" font-size="10" font-weight="700" fill="#a78bfa" text-anchor="middle">CONFIG</text>
+  </g>
+
+  <!-- ==================== FOOTER / METADATA ==================== -->
+  <g transform="translate(80, 1040)">
+    <text x="0" y="0" font-size="13" fill="#64748b">
+      © India Grid Explorer Architecture • DC Power Flow Simulation • 96 Interval 24-hr Replay Baseline • OpenStreetMap Data © OpenStreetMap contributors
+    </text>
+    <text x="1760" y="0" font-size="13" fill="#38bdf8" font-weight="600" text-anchor="end">
+      http://localhost:5173/grid • Ready for Production / Lab Deployment
+    </text>
+  </g>
+</svg>

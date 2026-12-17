@@ -1,0 +1,308 @@
+{
+  "date": "2026-08-31",
+  "source": "https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2026/09/202609081073775955.pdf",
+  "national": {
+    "solar": 168040.05,
+    "wind": 58520.32,
+    "hydro": 57246.43,
+    "biomass": 10869.17
+  },
+  "states": [
+    {
+      "name": "Andhra Pradesh",
+      "code": "28",
+      "solar": 8362.5,
+      "wind": 4484.68,
+      "biomass": 512.67,
+      "hydro": 3454.51
+    },
+    {
+      "name": "Arunachal Pradesh",
+      "code": "12",
+      "solar": 17.12,
+      "wind": 0.0,
+      "biomass": 0.0,
+      "hydro": 2255.61
+    },
+    {
+      "name": "Assam",
+      "code": "18",
+      "solar": 854.9,
+      "wind": 0.0,
+      "biomass": 8.0,
+      "hydro": 380.11
+    },
+    {
+      "name": "Bihar",
+      "code": "10",
+      "solar": 572.24,
+      "wind": 0.0,
+      "biomass": 143.9,
+      "hydro": 70.7
+    },
+    {
+      "name": "Chhattisgarh",
+      "code": "22",
+      "solar": 2141.34,
+      "wind": 0.0,
+      "biomass": 279.09,
+      "hydro": 228.9
+    },
+    {
+      "name": "Goa",
+      "code": "30",
+      "solar": 97.91,
+      "wind": 0.0,
+      "biomass": 0.0,
+      "hydro": 0.05
+    },
+    {
+      "name": "Gujarat",
+      "code": "24",
+      "solar": 34879.88,
+      "wind": 16721.75,
+      "biomass": 77.3,
+      "hydro": 2103.3
+    },
+    {
+      "name": "Haryana",
+      "code": "6",
+      "solar": 2899.36,
+      "wind": 0.0,
+      "biomass": 276.86,
+      "hydro": 73.5
+    },
+    {
+      "name": "Himachal Pradesh",
+      "code": "2",
+      "solar": 385.29,
+      "wind": 0.0,
+      "biomass": 9.2,
+      "hydro": 12584.48
+    },
+    {
+      "name": "Jammu & Kashmir",
+      "code": "1",
+      "solar": 189.14,
+      "wind": 0.0,
+      "biomass": 5.0,
+      "hydro": 3549.93
+    },
+    {
+      "name": "Jharkhand",
+      "code": "20",
+      "solar": 345.44,
+      "wind": 0.0,
+      "biomass": 19.1,
+      "hydro": 214.05
+    },
+    {
+      "name": "Karnataka",
+      "code": "29",
+      "solar": 12014.48,
+      "wind": 8968.34,
+      "biomass": 1889.11,
+      "hydro": 4973.93
+    },
+    {
+      "name": "Kerala",
+      "code": "32",
+      "solar": 2626.84,
+      "wind": 71.52,
+      "biomass": 2.27,
+      "hydro": 2284.67
+    },
+    {
+      "name": "Ladakh",
+      "code": "37",
+      "solar": 18.75,
+      "wind": 0.0,
+      "biomass": 0.0,
+      "hydro": 134.79
+    },
+    {
+      "name": "Madhya Pradesh",
+      "code": "23",
+      "solar": 6592.12,
+      "wind": 3686.45,
+      "biomass": 111.35,
+      "hydro": 2358.71
+    },
+    {
+      "name": "Maharashtra",
+      "code": "27",
+      "solar": 20398.93,
+      "wind": 6447.91,
+      "biomass": 2923.7,
+      "hydro": 3431.28
+    },
+    {
+      "name": "Manipur",
+      "code": "14",
+      "solar": 17.59,
+      "wind": 0.0,
+      "biomass": 0.0,
+      "hydro": 110.45
+    },
+    {
+      "name": "Meghalaya",
+      "code": "17",
+      "solar": 4.28,
+      "wind": 0.0,
+      "biomass": 13.8,
+      "hydro": 377.03
+    },
+    {
+      "name": "Mizoram",
+      "code": "15",
+      "solar": 35.02,
+      "wind": 0.0,
+      "biomass": 0.0,
+      "hydro": 105.47
+    },
+    {
+      "name": "Nagaland",
+      "code": "13",
+      "solar": 4.18,
+      "wind": 0.0,
+      "biomass": 0.0,
+      "hydro": 110.07
+    },
+    {
+      "name": "Odisha",
+      "code": "21",
+      "solar": 1246.83,
+      "wind": 0.0,
+      "biomass": 59.22,
+      "hydro": 2295.18
+    },
+    {
+      "name": "Punjab",
+      "code": "3",
+      "solar": 1667.19,
+      "wind": 0.0,
+      "biomass": 537.29,
+      "hydro": 1272.4
+    },
+    {
+      "name": "Rajasthan",
+      "code": "8",
+      "solar": 44370.37,
+      "wind": 5689.25,
+      "biomass": 136.15,
+      "hydro": 436.35
+    },
+    {
+      "name": "Sikkim",
+      "code": "11",
+      "solar": 7.56,
+      "wind": 0.0,
+      "biomass": 0.0,
+      "hydro": 2337.11
+    },
+    {
+      "name": "Tamil Nadu",
+      "code": "33",
+      "solar": 14353.58,
+      "wind": 12318.02,
+      "biomass": 1021.15,
+      "hydro": 2326.25
+    },
+    {
+      "name": "Telangana",
+      "code": "36",
+      "solar": 5165.14,
+      "wind": 128.1,
+      "biomass": 181.84,
+      "hydro": 2495.27
+    },
+    {
+      "name": "Tripura",
+      "code": "16",
+      "solar": 48.32,
+      "wind": 0.0,
+      "biomass": 0.0,
+      "hydro": 16.01
+    },
+    {
+      "name": "Uttar Pradesh",
+      "code": "9",
+      "solar": 6537.43,
+      "wind": 0.0,
+      "biomass": 2170.26,
+      "hydro": 552.2
+    },
+    {
+      "name": "Uttarakhand",
+      "code": "5",
+      "solar": 955.33,
+      "wind": 0.0,
+      "biomass": 144.64,
+      "hydro": 5269.17
+    },
+    {
+      "name": "West Bengal",
+      "code": "19",
+      "solar": 363.5,
+      "wind": 0.0,
+      "biomass": 343.52,
+      "hydro": 1439.7
+    },
+    {
+      "name": "Andaman & Nicobar Islands",
+      "code": "35",
+      "solar": 32.82,
+      "wind": 0.0,
+      "biomass": 0.0,
+      "hydro": 5.25
+    },
+    {
+      "name": "Chandigarh",
+      "code": "4",
+      "solar": 78.85,
+      "wind": 0.0,
+      "biomass": 0.0,
+      "hydro": 0.0
+    },
+    {
+      "name": "Dadra & Nagar Haveli and Daman & Diu",
+      "code": "38",
+      "solar": 143.4,
+      "wind": 0.0,
+      "biomass": 3.75,
+      "hydro": 0.0
+    },
+    {
+      "name": "Delhi",
+      "code": "7",
+      "solar": 465.6,
+      "wind": 0.0,
+      "biomass": 0.0,
+      "hydro": 0.0
+    },
+    {
+      "name": "Lakshadweep",
+      "code": "31",
+      "solar": 9.27,
+      "wind": 0.0,
+      "biomass": 0.0,
+      "hydro": 0.0
+    },
+    {
+      "name": "Puducherry",
+      "code": "34",
+      "solar": 92.51,
+      "wind": 0.0,
+      "biomass": 0.0,
+      "hydro": 0.0
+    },
+    {
+      "name": "Others",
+      "code": "",
+      "solar": 45.01,
+      "wind": 4.3,
+      "biomass": 0.0,
+      "hydro": 0.0
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+import snapshot from '@/lib/daily.json';
+import {baselineForecast,type DailyRecord} from '@/lib/forecast';
+export async function GET(){
+ let records:DailyRecord[]=snapshot,fetched=false,issue='';
+ try{const r=await fetch('https://gen-re.cea.gov.in/',{signal:AbortSignal.timeout(12000),headers:{Accept:'text/html'}});if(!r.ok)throw Error();const html=await r.text(),chunk=html.slice(html.indexOf('var labels = ['));const labels=JSON.parse(chunk.match(/var labels = (\[.*?\]);/)?.[1]||'null'),data=JSON.parse(chunk.match(/var data = (\{.*?\});/)?.[1]||'null');if(!Array.isArray(labels)||!Array.isArray(data?.solar)||labels.length!==data.solar.length||labels.length!==data.wind.length)throw Error();const parsed=labels.map((label:string,i:number)=>({date:label.split('-').reverse().join('-'),solar:Number(data.solar[i]),wind:Number(data.wind[i])}));if(!parsed.length||parsed.some((x:DailyRecord)=>!/^\d{4}-\d{2}-\d{2}$/.test(x.date)||!Number.isFinite(x.solar)||!Number.isFinite(x.wind)||x.solar<0||x.wind<0||Date.parse(x.date)>Date.now()))throw Error();records=parsed;fetched=true;}catch{issue='The source could not be refreshed. Showing saved official observations with their original dates.'}
+ const last=records.at(-1)!;return Response.json({records,last,fetched,issue,checkedAt:new Date().toISOString(),stale:Date.now()-Date.parse(last.date)>3*86400000,forecast:baselineForecast(records),source:'https://gen-re.cea.gov.in/',unit:'MU',frequency:'daily'},{headers:{'Cache-Control':'private,max-age=300'}});
+}

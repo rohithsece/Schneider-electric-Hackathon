@@ -1,0 +1,70 @@
+{
+  "data": {
+    "as_of": "31.08.2026",
+    "national": {
+      "state": "India",
+      "solar_MW": 168040.05,
+      "wind_MW": 58520.32,
+      "small_hydro_MW": 5181.76,
+      "bio_MW": 10869.17,
+      "large_hydro_MW": 52064.67,
+      "total_MW": 295554.37
+    },
+    "states": [],
+    "raw_table_found": true,
+    "state_wise_pdf_url": "https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2026/09/202609081073775955.pdf",
+    "sector_rows": [
+      {
+        "sector": "Solar Power*",
+        "cumulative_MW": 168040.05
+      },
+      {
+        "sector": "Wind Power",
+        "cumulative_MW": 58520.32
+      },
+      {
+        "sector": "Biomass (Bagasse) Cogeneration",
+        "cumulative_MW": 9821.32
+      },
+      {
+        "sector": "Biomass(non-bagasse)Cogeneration",
+        "cumulative_MW": 1047.85
+      },
+      {
+        "sector": "Waste to Energy",
+        "cumulative_MW": 324.24
+      },
+      {
+        "sector": "Waste to Energy (off-grid)",
+        "cumulative_MW": 554.16
+      },
+      {
+        "sector": "Small Hydro Power",
+        "cumulative_MW": 5181.76
+      },
+      {
+        "sector": "Sub Total (Exc. Large Hydro)",
+        "cumulative_MW": 243489.7
+      },
+      {
+        "sector": "Large Hydro^",
+        "cumulative_MW": 52064.67
+      },
+      {
+        "sector": "Total RE",
+        "cumulative_MW": 295554.37
+      },
+      {
+        "sector": "Nuclear Power#",
+        "cumulative_MW": 8780
+      },
+      {
+        "sector": "Total Non-Fossil",
+        "cumulative_MW": 304334.37
+      }
+    ]
+  },
+  "sourceUrl": "https://mnre.gov.in/en/physical-progress/",
+  "fetchedAt": "2026-09-27T07:13:21.661Z",
+  "status": "ok"
+}

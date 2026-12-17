@@ -1,0 +1,16 @@
+node_modules
+.next
+.vinext
+out
+dist
+.wrangler
+.vercel
+.sites-runtime
+.agents
+.codex
+.env*
+outputs
+work
+data/demand
+coverage
+*.log
